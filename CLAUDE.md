@@ -1,6 +1,6 @@
 # Morning Dashboard (모닝 브리핑)
 
-개인 아침 대시보드. GitHub Pages(main 브랜치)로 서비스된다. 매일 06:30 사용자 PC의 작업 스케줄러가 `pipeline/run.sh`를 실행한다.
+개인 아침 대시보드. GitHub Pages(main 브랜치)로 서비스된다. 매일 06:30 맥의 launchd(`com.nofail.morning-briefing`)가 `pipeline/mac/run_mac.sh`를 실행한다. `pipeline/run.sh`는 이전 윈도우용이다.
 
 ## 구조
 | 경로 | 역할 |
@@ -14,8 +14,10 @@
 | `pipeline/validate.py` | 4단계 검증(URL 조작·발언 조작·중복·cap) — 실패 시 발행 차단 |
 | `pipeline/publish.py` | 5단계 `news/<date>.json`, `news/index.json`, `state/seen.json`(14일 기억) 갱신 |
 | `pipeline/voice_server.py` | 음성 기록 도우미(127.0.0.1:8770, 로그인 시 작업 스케줄러 `MorningVoice`가 pythonw로 실행). 쓰기 페이지 🎙 → faster-whisper large-v3(GPU, int8_float16) 받아쓰기 → `claude -p --model sonnet`으로 항목별 정리. CUDA DLL은 pip `nvidia-cublas-cu12`·`nvidia-cudnn-cu12`. 로그 `logs/voice.log` |
+| `pipeline/mac/run_mac.sh` | 맥용 일일 발행(현재 정본). 1~5단계를 순서대로 실행하고 push한다. 파이썬 환경은 `~/.local/share/morning-dashboard/venv` |
+| `pipeline/mac/voice_mac.py` | 맥용 음성 기록 도우미(launchd `com.nofail.morning-voice`, 로그인 시 자동). `voice_server.py`를 재사용하고 받아쓰기만 mlx-whisper로 바꾼다. 환경은 `~/.local/share/morning-dashboard/venv-voice` |
 
 ## 규칙
 - 편집 단계는 `work/<date>/draft.json`만 쓴다. `index.html`, `routine.json`, `sources.json`, `pipeline/`은 건드리지 않는다.
 - 모든 뉴스·발언 URL은 수집 단계에서 나온 URL 그대로여야 한다(validate.py가 강제).
-- 수동 실행: `bash pipeline/run.sh` (이미 발행된 날 다시 만들려면 `FORCE=1 bash pipeline/run.sh`).
+- 수동 실행(맥): `bash pipeline/mac/run_mac.sh` (이미 발행된 날 다시 만들려면 앞에 `FORCE=1`, 게시 없이 시험하려면 `NO_PUBLISH=1`).

@@ -506,9 +506,9 @@ input[type=date].in{color-scheme:light;max-width:200px}
   async function voiceToggle(){
     const btn = $('vRec');
     if(rec && rec.state==='recording'){ rec.stop(); return; }
-    btn.disabled = true; vstat('PC 음성 도우미 연결 중…');
+    btn.disabled = true; vstat('음성 도우미 연결 중…');
     try{ await vfetch('/health',{},2500); }
-    catch(e){ btn.disabled=false; vstat('PC 음성 도우미가 꺼져 있어요. 이 PC에서 작업 스케줄러의 MorningVoice를 실행하거나 PC에 다시 로그인해 주세요.', true); return; }
+    catch(e){ btn.disabled=false; vstat('음성 도우미가 꺼져 있어요. 맥에서 로그아웃 후 다시 로그인해 주세요. (윈도우 PC는 작업 스케줄러의 MorningVoice 실행)', true); return; }
     let stream;
     try{ stream = await navigator.mediaDevices.getUserMedia({audio:true}); }
     catch(e){ btn.disabled=false; vstat('마이크 권한이 없어요. 주소창 왼쪽 자물쇠에서 마이크를 허용해 주세요.', true); return; }
