@@ -1,6 +1,6 @@
 # Morning Dashboard (모닝 브리핑)
 
-개인 아침 대시보드. 이 맥의 프로젝트 폴더가 서버다(`pipeline/mac/server.py`, 맥 `http://localhost:8780`, 폰은 같은 와이파이에서 `http://localhost:8780/connect`의 QR로 연결). GitHub Pages(main 브랜치)에는 뉴스 공개본이 올라가며 기록 동기화는 없다. 매일 06:30 맥의 launchd(`com.nofail.morning-briefing`)가 `pipeline/mac/run_mac.sh`를 실행한다. `pipeline/run.sh`는 이전 윈도우용이다.
+개인 아침 대시보드. 이 맥의 프로젝트 폴더가 서버다(`pipeline/mac/server.py`, 맥 `http://localhost:8780`, 폰은 같은 와이파이에서 `http://localhost:8780/connect`의 QR로 연결). **맥에서만 독립적으로 돌아간다.** 깃허브에서 받거나 올리지 않으며, 윈도우 PC와 GitHub Pages(이전 버전)와는 무관하다. 매일 06:30 맥의 launchd(`com.nofail.morning-briefing`)가 `pipeline/mac/run_mac.sh`를 실행한다. `pipeline/run.sh`는 이전 윈도우용이라 맥에서는 쓰지 않는다.
 
 ## 구조
 | 경로 | 역할 |
@@ -15,7 +15,7 @@
 | `pipeline/validate.py` | 4단계 검증(URL 조작·발언 조작·중복·cap) — 실패 시 발행 차단 |
 | `pipeline/publish.py` | 5단계 `news/<date>.json`, `news/index.json`, `state/seen.json`(14일 기억) 갱신 |
 | `pipeline/voice_server.py` | 음성 기록 도우미(127.0.0.1:8770, 로그인 시 작업 스케줄러 `MorningVoice`가 pythonw로 실행). 쓰기 페이지 🎙 → faster-whisper large-v3(GPU, int8_float16) 받아쓰기 → `claude -p --model sonnet`으로 항목별 정리. CUDA DLL은 pip `nvidia-cublas-cu12`·`nvidia-cudnn-cu12`. 로그 `logs/voice.log` |
-| `pipeline/mac/run_mac.sh` | 맥용 일일 발행(현재 정본). 1~5단계를 순서대로 실행하고 push한다. 파이썬 환경은 `~/.local/share/morning-dashboard/venv` |
+| `pipeline/mac/run_mac.sh` | 맥용 일일 발행(현재 정본). 1~5단계를 순서대로 실행하고 이 폴더의 `news/`에 발행한다. pull·push 없음. 파이썬 환경은 `~/.local/share/morning-dashboard/venv` |
 | `pipeline/mac/server.py` | 화면 서비스·기록 동기화·음성 도우미 전달(launchd `com.nofail.morning-server`). 기록은 `data/records.json`, 접속 키는 `~/.local/share/morning-dashboard/access-key` |
 | `pipeline/mac/voice_mac.py` | 맥용 음성 기록 도우미(launchd `com.nofail.morning-voice`, 로그인 시 자동). `voice_server.py`를 재사용하고 받아쓰기만 mlx-whisper로 바꾼다. 환경은 `~/.local/share/morning-dashboard/venv-voice` |
 
@@ -23,4 +23,4 @@
 - `data/`는 개인 기록이다. 저장소가 공개이므로 절대 커밋하지 않는다(.gitignore).
 - 편집 단계는 `work/<date>/draft.json`만 쓴다. `index.html`, `routine.json`, `sources.json`, `pipeline/`은 건드리지 않는다.
 - 모든 뉴스·발언 URL은 수집 단계에서 나온 URL 그대로여야 한다(validate.py가 강제).
-- 수동 실행(맥): `bash pipeline/mac/run_mac.sh` (이미 발행된 날 다시 만들려면 앞에 `FORCE=1`, 게시 없이 시험하려면 `NO_PUBLISH=1`).
+- 수동 실행(맥): `bash pipeline/mac/run_mac.sh` (이미 발행된 날 다시 만들려면 앞에 `FORCE=1`, 발행 없이 시험하려면 `NO_PUBLISH=1`).

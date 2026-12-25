@@ -117,6 +117,20 @@ def latest_issue():
 
 
 # ---------------- 폰 연결 안내 ----------------
+TS = ["/opt/homebrew/opt/tailscale/bin/tailscale", f"--socket={Path.home()}/.local/share/morning-dashboard/tailscale/tailscaled.sock"]
+
+
+def outside_address():
+    """Tailscale로 어디서나 열리는 HTTPS 주소. 아직 연결 전이면 None."""
+    try:
+        web = json.loads(subprocess.run([*TS, "serve", "status", "--json"], capture_output=True, text=True, timeout=5).stdout).get("Web") or {}
+        host = next(iter(web)).removesuffix(":443")
+        st = json.loads(subprocess.run([*TS, "status", "--json"], capture_output=True, text=True, timeout=5).stdout)
+        return f"https://{host}/" if st.get("BackendState") == "Running" else None
+    except Exception:
+        return None
+
+
 def addresses():
     out = []
     try:
@@ -134,19 +148,21 @@ def addresses():
 
 
 def connect_page():
-    key, cards = access_key(), ""
-    for n, u in enumerate(addresses()):
+    key, cards, outside = access_key(), "", outside_address()
+    urls = [(outside, "어디서나 (추천)")] if outside else []
+    urls += [(u, "집 와이파이에서만" + (" · 다른 주소" if n else "")) for n, u in enumerate(addresses())]
+    for u, label in urls:
         link = f"{u}#key={key}"
         try:
             import segno
             qr = segno.make(link, error="m").svg_inline(scale=5, border=3)
         except ImportError:
             qr = ""
-        cards += f"<section><h2>{'1. 먼저 이 QR' if n == 0 else '2. 안 열리면 이 QR'}</h2>{qr}<p>{html.escape(u)}</p></section>"
+        cards += f"<section><h2>{label}</h2>{qr}<p>{html.escape(u)}</p></section>"
     return f"""<!DOCTYPE html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width">
 <title>폰 연결 · 모닝 브리핑</title><style>body{{font-family:-apple-system,sans-serif;background:#F6F3EE;color:#2B2926;max-width:820px;margin:40px auto;padding:0 20px;line-height:1.7}}
 main{{display:flex;flex-wrap:wrap;gap:16px}}section{{background:#fff;border:1px solid #E4DED5;border-radius:16px;padding:20px}}h2{{font-size:17px;margin:0 0 10px}}code{{background:#D8ED7B;padding:3px 9px;border-radius:7px;font-size:18px}}a{{color:inherit}}</style>
-<h1>폰 연결</h1><p>폰을 이 맥과 <b>같은 와이파이</b>에 연결하고 카메라로 QR을 찍으세요. 열린 화면을 공유 메뉴에서 <b>홈 화면에 추가</b>하면 앱처럼 쓸 수 있어요.</p>
+<h1>폰 연결</h1><p>{"폰에 <b>Tailscale</b> 앱을 설치하고 맥과 같은 계정으로 로그인한 뒤, 첫 번째 QR을 찍으세요. 밖에서도 열리고 녹음도 돼요." if outside else "폰을 이 맥과 <b>같은 와이파이</b>에 연결하고 카메라로 QR을 찍으세요."} 열린 화면을 공유 메뉴에서 <b>홈 화면에 추가</b>하면 앱처럼 쓸 수 있어요.</p>
 <main>{cards}</main><p>접속 키를 물으면 입력하세요: <code>{html.escape(key)}</code><br>이 키가 있으면 내 기록을 볼 수 있으니 다른 사람에게 알려주지 마세요.</p><p><a href="/">← 대시보드로</a></p></html>"""
 
 

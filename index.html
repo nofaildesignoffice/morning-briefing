@@ -689,7 +689,7 @@ input[type=date].in{color-scheme:light;max-width:200px}
   }
   // 브라우저 confirm 대신 두 번 누르기로 삭제 확인
   function confirmDel(){ const b=$('edDel'); if(b.dataset.arm) return true; b.dataset.arm=1; b.textContent='한 번 더 누르면 삭제'; setTimeout(()=>{ if(b.isConnected){ delete b.dataset.arm; b.textContent='삭제'; } },3000); return false; }
-  /* ---------- 음성 기록: PC의 음성 도우미(pipeline/voice_server.py)가 받아쓰기 + claude -p 정리 ---------- */
+  /* ---------- 음성 기록: 맥의 음성 도우미(pipeline/mac/voice_mac.py)가 받아쓰기 + claude -p 정리 ---------- */
   const VOICE = server ? 'api/voice' : 'http://127.0.0.1:8770';
   // 폰에서 http 주소로 열면 브라우저가 마이크를 막는다 → 키보드 받아쓰기로 적은 글을 Claude가 정리
   const NO_MIC = server && !navigator.mediaDevices?.getUserMedia;
@@ -716,7 +716,7 @@ input[type=date].in{color-scheme:light;max-width:200px}
     if(rec && rec.state==='recording'){ rec.stop(); return; }
     btn.disabled = true; vstat('음성 도우미 연결 중…');
     try{ await vfetch('/health',{},2500); }
-    catch(e){ btn.disabled=false; vstat('음성 도우미가 꺼져 있어요. 맥에서 로그아웃 후 다시 로그인해 주세요. (윈도우 PC는 작업 스케줄러의 MorningVoice 실행)', true); return; }
+    catch(e){ btn.disabled=false; vstat('음성 도우미가 꺼져 있어요. 맥에서 로그아웃 후 다시 로그인해 주세요.', true); return; }
     let stream;
     try{ stream = await navigator.mediaDevices.getUserMedia({audio:true}); }
     catch(e){ btn.disabled=false; vstat('마이크 권한이 없어요. 주소창 왼쪽 자물쇠에서 마이크를 허용해 주세요.', true); return; }
