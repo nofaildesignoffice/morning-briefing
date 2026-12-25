@@ -7,7 +7,12 @@
 <title>모닝 브리핑</title>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="icon" href="data:,">
+<link rel="icon" type="image/png" href="icon-180.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#F6F3EE">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="모닝 브리핑">
 <style>
 :root{
   --bg:#F6F3EE; --side:#EFEBE4; --surface:#FFFFFF; --raised:#F4F0EA; --line:#E4DED5;
@@ -139,17 +144,75 @@ select{background:var(--surface);border:1px solid var(--line);border-radius:10px
 .src{grid-column:1/-1;font-size:12.5px;color:var(--dim);margin-top:4px}
 .src a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
 
-/* voices */
-.voices{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
-.voice{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:22px;display:flex;flex-direction:column;gap:12px}
-.voice .who{display:flex;align-items:center;gap:12px}
-.avatar{width:40px;height:40px;border-radius:12px;background:var(--lavender);color:var(--dark-ink);display:grid;place-items:center;font-weight:800;font-size:15px;flex-shrink:0}
-.who b{display:block;font-size:15px}
-.who span{font-size:12.5px;color:var(--muted)}
-.quote{font-size:16px;font-weight:600;line-height:1.55;letter-spacing:-.2px;border-left:3px solid var(--lav-ink);padding-left:14px}
-.orig{font-size:13px;color:var(--dim);font-style:italic}
-.voice .ctx{font-size:14px;color:#47403A}
-.voice .src{margin-top:auto}
+/* 비서 브리핑 */
+.bf-hero{background:var(--dark-ink);color:#F6F3EE;border-radius:24px;padding:46px 52px 48px;margin-top:20px}
+.bf-meta{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:#BDB4AA}
+.bf-meta b{color:var(--lime);font-weight:700}
+.bf-hero h2{font-size:clamp(27px,3.5vw,44px);line-height:1.3;letter-spacing:-1.4px;font-weight:780;margin:18px 0 16px;max-width:21em;text-wrap:balance}
+.bf-hero p{font-size:18px;line-height:1.8;color:#E3DCD3;max-width:42em}
+.mk{display:flex;gap:10px;overflow-x:auto;margin:14px 0 0;padding-bottom:6px;scroll-snap-type:x proximity;scrollbar-width:thin}
+.mk>div{flex:1 0 auto;min-width:172px;scroll-snap-align:start;background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:14px 16px}
+.mk .nm{font-size:13px;color:var(--muted);white-space:nowrap}
+.mk .vl{font-size:19px;font-weight:750;letter-spacing:-.6px;font-variant-numeric:tabular-nums;margin-top:1px;white-space:nowrap}
+.mk .vl small{font-size:12px;font-weight:600;color:var(--muted);margin-left:2px}
+.mk svg{display:block;width:100%;height:34px;margin:8px 0 7px;overflow:visible}
+.mk .ch{display:flex;justify-content:space-between;gap:10px;font-size:12px;font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap}
+.up{color:#C23B32}.dn{color:#2C63B8}
+.mk .up,.mk .dn{font-weight:700}
+.mk-note{font-size:12px;color:var(--dim);margin-top:4px}
+.bf-cols{display:grid;grid-template-columns:minmax(0,1fr) 316px;gap:60px;margin-top:20px;align-items:start}
+.story{padding:44px 0 46px;border-bottom:1px solid var(--line);max-width:46em}
+.story:last-child{border-bottom:0}
+.story .k{display:inline-block;font-size:13.5px;font-weight:700;color:var(--dark-ink);background:var(--kc);border-radius:8px;padding:4px 11px}
+.story h3{font-size:clamp(22px,2.3vw,29px);line-height:1.4;letter-spacing:-.9px;font-weight:760;margin:14px 0 18px;text-wrap:balance}
+.story p{font-size:17px;line-height:1.88;color:#3A3530;margin-bottom:16px}
+.take{background:#EEF6C6;border-radius:15px;padding:18px 22px;margin-top:24px;font-size:16.5px;line-height:1.75;font-weight:550}
+.take b{display:block;font-size:13.5px;color:var(--lime-ink);margin-bottom:3px}
+.refs{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:16px;font-size:13px;color:var(--dim)}
+.refs a{color:var(--muted);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+.refs a:hover{color:var(--ink);text-decoration-color:currentColor}
+.rail{position:sticky;top:76px;display:grid;gap:34px;padding-top:44px}
+.rail h3{font-size:17px;font-weight:750;margin-bottom:6px;letter-spacing:-.3px}
+.flow{padding:14px 0;border-top:1px solid var(--line)}
+.flow div{display:flex;justify-content:space-between;font-size:15px;font-weight:700}
+.flow p,.wt p{font-size:14.5px;line-height:1.65;color:#544C45;margin-top:4px}
+.flow .d{font-size:13px;font-weight:700;color:var(--muted)}
+.wt{padding:14px 0;border-top:1px solid var(--line)}
+.wt b{font-size:15px}.wt span{display:block;font-size:13px;font-weight:700;color:var(--lav-ink)}
+.bf-part{margin-top:62px}
+.bf-more{display:flex;gap:10px;flex-wrap:wrap}
+/* 고수들의 인사이트 */
+.gurus{columns:2;column-gap:18px}
+.guru{break-inside:avoid;margin-bottom:18px;background:var(--surface);border:1px solid var(--line);border-radius:19px;padding:26px 28px}
+.guru .tp{font-size:13px;font-weight:700;color:var(--lav-ink)}
+.guru blockquote{margin:8px 0 14px;font-size:20px;line-height:1.55;font-weight:700;letter-spacing:-.5px}
+.guru .in{all:unset;display:block;font-size:15.5px;line-height:1.8;color:#47403A}
+.guru .by{display:flex;align-items:center;gap:12px;margin-top:18px}
+.guru .by b{display:block;font-size:15px;line-height:1.4}.guru .by span{font-size:13px;color:var(--muted)}
+.guru .by .avatar{border-radius:50%;font-size:15px;color:var(--dark-ink)}
+.guru .by a{margin-left:auto;font-size:13px;white-space:nowrap;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.guru details{margin-top:14px;font-size:13.5px;color:var(--muted)}
+.guru summary{cursor:pointer}
+.guru details p{margin-top:6px;line-height:1.65}
+/* 새 도구 */
+.radar{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px}
+.tool{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:19px;padding:24px 26px;transition:background .15s}
+.tool:hover{background:var(--raised)}
+.tool .kd{font-size:13px;font-weight:700;color:var(--lime-ink)}
+.tool h4{font-size:20px;font-weight:750;letter-spacing:-.5px;margin:3px 0 9px;overflow-wrap:anywhere}
+.tool p{font-size:15px;line-height:1.7;color:#47403A}
+.tool .us{margin-top:12px;font-weight:600;color:var(--ink)}
+.tool .so{margin-top:auto;padding-top:16px;font-size:13px;color:var(--dim)}
+/* 오늘 화면의 브리핑 카드 */
+.hb{display:block;background:var(--dark-ink);color:#F6F3EE;border-radius:20px;padding:32px 34px}
+.hb .label{color:#BDB4AA;margin-bottom:8px}
+.hb h3{font-size:26px;line-height:1.4;letter-spacing:-.8px;font-weight:760;text-wrap:balance}
+.hb>p{color:#E3DCD3;font-size:16px;line-height:1.75;margin-top:12px}
+.hb ul{list-style:none;margin:20px 0 0;padding:0}
+.hb li{padding:12px 0;border-top:1px solid rgba(255,255,255,.13);font-size:15.5px;line-height:1.55;font-weight:600}
+.hb li span{display:block;font-size:13px;color:var(--lime);font-weight:700}
+
+.avatar{width:40px;height:40px;background:var(--lavender);display:grid;place-items:center;font-weight:800;flex-shrink:0}
 
 /* notes (독서·공부·일기) */
 .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:22px}
@@ -202,14 +265,18 @@ input[type=date].in{color-scheme:light;max-width:200px}
 .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:var(--lime);color:var(--dark-ink);font-weight:700;font-size:14px;padding:11px 20px;border-radius:12px;opacity:0;pointer-events:none;transition:.25s}
 .toast.show{opacity:1;transform:translateX(-50%)}
 
+.keybox{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:18px}
+.keybox[hidden]{display:none}
+.keybox p{flex:1 1 240px;font-size:14px;color:var(--muted);line-height:1.6}
+.keybox .in{flex:1 1 170px;width:auto;font-size:16px}
 .empty{text-align:center;color:var(--muted);padding:44px 20px}
 .view{display:none}.view.show{display:block}
 
-@media (max-width:1100px){.hero,.brief-row{grid-template-columns:1fr}}
+@media (max-width:1100px){.hero,.brief-row{grid-template-columns:1fr}.bf-cols{grid-template-columns:1fr;gap:0}.rail{position:static;padding-top:8px}.gurus{columns:1}}
 /* 모바일 하단 탭바 */
 .tabbar{display:none}
 @media (max-width:860px){
-  .shell{grid-template-columns:1fr}
+  .shell{grid-template-columns:minmax(0,1fr)}
   .sidebar{position:static;height:auto;padding:14px 18px;border-right:0;border-bottom:1px solid var(--line)}
   .brand{margin-bottom:0;font-size:18px}.brand-mark{width:32px;height:32px;font-size:14px}
   .nav,.nav-group,.side-bottom{display:none}
@@ -226,6 +293,16 @@ input[type=date].in{color-scheme:light;max-width:200px}
   .toast{bottom:calc(84px + env(safe-area-inset-bottom))}
   .jump{top:0}
   .routine-list,.row2{grid-template-columns:1fr}
+  .jump{margin:0 -16px 4px;border-radius:0;padding:6px 12px;scrollbar-width:none}.jump::-webkit-scrollbar{display:none}
+  .bf-hero{margin:14px -16px 0;border-radius:0;padding:32px 22px 34px}
+  .bf-hero h2{letter-spacing:-1px;margin:14px 0 12px}.bf-hero p{font-size:17px}
+  .mk{margin-right:-16px;padding-right:16px}
+  .story{padding:34px 0 36px}
+  .take{padding:16px 18px}
+  .bf-part{margin-top:48px}
+  .guru{padding:22px 20px}.guru blockquote{font-size:18.5px}
+  .hb{padding:26px 22px}.hb h3{font-size:23px}
+  .in{font-size:16px}   /* 16px보다 작으면 아이폰이 입력할 때 화면을 확대한다 */
   .kpis{grid-template-columns:1fr 1fr 1fr;gap:8px}.kpis .card{padding:14px}
   .news{grid-template-columns:1fr}.news .meta{grid-column:1;grid-row:auto}
 }
@@ -254,6 +331,12 @@ input[type=date].in{color-scheme:light;max-width:200px}
     </div>
     <div class="sample-banner" id="sampleBanner" hidden>디자인 시안용 예시 데이터입니다. 실제 뉴스가 아닙니다.</div>
 
+    <form class="card keybox" id="keyBox" autocomplete="off" hidden>
+      <p><b>접속 키를 한 번만 입력해 주세요.</b><br>맥에서 localhost:8780/connect 를 열면 보여요.</p>
+      <input class="in" id="keyIn" aria-label="접속 키" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="접속 키">
+      <button class="btn primary" type="submit">연결</button>
+    </form>
+
     <!-- HOME -->
     <section class="view" id="view-home">
       <div class="grid hero">
@@ -271,10 +354,10 @@ input[type=date].in{color-scheme:light;max-width:200px}
       </div>
 
       <hr class="divider">
-      <div class="sec-title"><div><h2>오늘 꼭 알아야 할 3가지</h2><p>분야 카드를 누르면 뉴스레터의 해당 분야로 이동해요.</p></div>
-        <a class="btn primary" href="#newsletter">뉴스레터 전체 읽기 →</a></div>
+      <div class="sec-title"><div><h2>오늘의 브리핑</h2></div>
+        <a class="btn primary" href="#newsletter">브리핑 읽기</a></div>
       <div class="grid brief-row">
-        <div class="card lav brief"><div class="label">TODAY IN 3 LINES</div><ol id="brief"></ol></div>
+        <div id="homeBrief"></div>
         <div class="mini" id="mini"></div>
       </div>
     </section>
@@ -282,7 +365,6 @@ input[type=date].in{color-scheme:light;max-width:200px}
     <!-- NEWSLETTER (한 페이지) -->
     <section class="view" id="view-newsletter">
       <nav class="jump" id="jump"></nav>
-      <div id="nlBriefWrap"><div class="card lav brief" style="margin-top:22px"><div class="label">TODAY IN 3 LINES</div><ol id="nlBrief"></ol></div></div>
       <div id="nlBody"></div>
     </section>
 
@@ -291,7 +373,7 @@ input[type=date].in{color-scheme:light;max-width:200px}
       <div class="kpis" id="noteKpis"></div>
       <div class="list-tools"><input class="in" id="noteSearch" type="search" placeholder="기록 검색"><a class="btn primary" id="noteNew">+ 새로 쓰기</a></div>
       <div class="entries" id="entries"></div>
-      <div class="backup">기록은 이 브라우저에만 저장돼요(사이트·GitHub에 올라가지 않음).
+      <div class="backup"><span id="syncInfo">기록은 이 브라우저에만 저장돼요(사이트·GitHub에 올라가지 않음).</span>
         <a id="bkExport">전체 백업 받기</a> · <a id="bkImport">백업 불러오기</a><input type="file" id="bkFile" accept="application/json" hidden></div>
     </section>
 
@@ -356,12 +438,78 @@ input[type=date].in{color-scheme:light;max-width:200px}
   const toast = msg => { const t=$('toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(toast.t); toast.t=setTimeout(()=>t.classList.remove('show'),1800); };
   let issue = null;
 
+  /* ---------- 동기화: 맥 서버(pipeline/mac/server.py)로 열었을 때 폰·맥 기록을 맞춘다 ----------
+     localStorage는 그대로 쓰고(오프라인에서도 동작), 항목별로 나중에 고친 쪽이 남는다. GitHub Pages에서는 꺼진다. */
+  const lsGet = (k,d) => { try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d} };
+  let server = !location.hostname.endsWith('github.io') && !SAMPLE, syncing = false, again = false, knownIssue = '';
+  function localState(){
+    const s = {notes:{}, deleted:lsGet('deleted',{}), routine:{}};
+    Object.keys(NOTES).forEach(k=>s.notes[k]=notes(k));
+    for(let i=0;i<localStorage.length;i++){ const m=/^routine:(.+)$/.exec(localStorage.key(i)); if(!m) continue;
+      const t=lsGet('routineT:'+m[1],{}); s.routine[m[1]]=Object.fromEntries(Object.entries(load(m[1])).map(([id,v])=>[id,[!!v,t[id]||0]])); }
+    return s;
+  }
+  function mergeState(r){
+    let changed = false; const del = lsGet('deleted',{});
+    Object.entries(r.deleted||{}).forEach(([k,t])=>{ if(t>(del[k]||0)) del[k]=t; });
+    localStorage.setItem('deleted',JSON.stringify(del));
+    Object.keys(NOTES).forEach(kind=>{
+      const cur=notes(kind), map=new Map(cur.map(x=>[x.id,x])); let c=false;
+      (r.notes?.[kind]||[]).forEach(x=>{ const o=map.get(x.id); if(!o || (x.updated||0)>(o.updated||0)){ map.set(x.id,x); c=true; } });
+      const out=[...map.values()].filter(x=>!((del[`${kind}/${x.id}`]??-1)>=(x.updated||0)));
+      if(c || out.length!==cur.length){ localStorage.setItem('notes:'+kind,JSON.stringify(out)); changed=true; }
+    });
+    Object.entries(r.routine||{}).forEach(([d,items])=>{
+      const v=load(d), t=lsGet('routineT:'+d,{}); let c=false;
+      Object.entries(items).forEach(([id,[val,ts]])=>{ if(!(id in v) || ts>(t[id]||0) || (ts===(t[id]||0) && val && !v[id])){ v[id]=val; t[id]=ts; c=true; } });
+      if(c){ localStorage.setItem('routine:'+d,JSON.stringify(v)); localStorage.setItem('routineT:'+d,JSON.stringify(t)); changed=true; }
+    });
+    return changed;
+  }
+  const writing = () => $('view-write').classList.contains('show');
+  function refreshRecords(){
+    const st=load(todayKey); document.querySelectorAll('.r-item').forEach(el=>el.classList.toggle('on',!!st[el.dataset.id]));
+    updRoutine(); renderNav();
+    if($('view-note').classList.contains('show')){ renderEntries(); renderNoteKpis(); }   // 작성 중인 화면은 건드리지 않는다
+  }
+  const syncInfo = t => { $('syncInfo').textContent = t; };
+  async function sync(){
+    if(!server) return; if(syncing){ again=true; return; }
+    syncing = true;
+    try{
+      const r = await fetch('api/sync',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(localState()),signal:AbortSignal.timeout?.(20000)});
+      $('keyBox').hidden = r.status!==401;
+      if(r.status===401) syncInfo('아직 맥과 연결되지 않아 이 기기에만 저장돼요. 위에 접속 키를 입력해 주세요.');
+      else if([404,405,501].includes(r.status)) server = false;      // 동기화가 없는 일반 웹서버
+      else if(!r.ok) throw new Error('HTTP '+r.status);
+      else {
+        const d = await r.json(); if(mergeState(d)) refreshRecords();
+        syncInfo('기록은 맥의 프로젝트 폴더에 저장되고 폰과 맥에서 같이 보여요(GitHub에 올라가지 않음).');
+        if(knownIssue && d.latest>knownIssue && !writing()) location.reload();   // 새 호가 발행됨
+      }
+    }catch(e){ syncInfo('지금은 맥 서버에 연결되지 않아요. 이 기기에 저장해 두고, 연결되면 자동으로 맞출게요.'); }
+    finally{ syncing=false; if(again){ again=false; sync(); } }
+  }
+  async function login(key){
+    const r = await fetch('api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({key})}).catch(()=>null);
+    toast(r?.ok ? '맥과 연결했어요' : r?.status===401 ? '접속 키가 달라요' : '맥 서버에 연결되지 않아요');
+    return sync();
+  }
+  $('keyBox').onsubmit = e => { e.preventDefault(); const k=$('keyIn').value.trim(); if(k) login(k); };
+  function wake(){
+    if(document.visibilityState!=='visible') return;
+    if(ymd(KST())!==todayKey && !writing()) return location.reload();   // 열어둔 채 날짜가 바뀜
+    sync();
+  }
+  document.addEventListener('visibilitychange',wake); window.addEventListener('online',wake); setInterval(wake,30000);
+
   /* ---------- routine ---------- */
   let ids = [];
   const load = k => { try{return JSON.parse(localStorage.getItem('routine:'+k)||'{}')}catch(e){return {}} };
   const ratio = k => { const s=load(k); return ids.length ? ids.filter(i=>s[i]).length/ids.length : 0; };
   function setRoutine(id, val){
     const st=load(todayKey); st[id]=val; localStorage.setItem('routine:'+todayKey,JSON.stringify(st));
+    const ts=lsGet('routineT:'+todayKey,{}); ts[id]=Date.now(); localStorage.setItem('routineT:'+todayKey,JSON.stringify(ts)); sync();
     document.querySelectorAll(`.r-item[data-id="${id}"]`).forEach(el=>el.classList.toggle('on',val)); updRoutine();
   }
   function renderRoutine(cfg){
@@ -399,13 +547,6 @@ input[type=date].in{color-scheme:light;max-width:200px}
   const sectionBlock = k => { const s=sec(k);
     if(!s.items.length) return '<div class="card empty">오늘은 이 분야에 다룰 만한 새 소식이 없어요.</div>';
     return `${s.keywords?.length?`<div class="kw">${s.keywords.map(x=>`<span>#${esc(x)}</span>`).join('')}</div>`:''}<div class="news-list">${s.items.map(newsCard).join('')}</div>`; };
-  const voiceCard = v => `<div class="voice">
-      <div class="who"><span class="avatar">${esc((v.person||'?').trim().slice(0,1))}</span><div><b>${esc(v.person)}</b><span>${esc(v.role||'')}</span></div></div>
-      <div class="quote">“${esc(v.quote)}”</div>
-      ${v.original?`<div class="orig">${esc(v.original)}</div>`:''}
-      ${v.context?`<div class="ctx">${esc(v.context)}</div>`:''}
-      <div class="src">${esc(v.source||'')}${v.date?` · ${esc(v.date)}`:''}${v.url?` · <a href="${esc(v.url)}" target="_blank" rel="noopener">원문</a>`:''}</div>
-    </div>`;
   const briefHtml = () => (issue?.brief||[]).map(b=>`<li>${esc(b)}</li>`).join('') || '<li>아직 발행된 브리핑이 없어요.</li>';
 
   const notes = kind => { try{return JSON.parse(localStorage.getItem('notes:'+kind)||'[]')}catch(e){return []} };
@@ -428,29 +569,79 @@ input[type=date].in{color-scheme:light;max-width:200px}
     $('tabbar').innerHTML = TABS.map(([k,t])=>`<a href="#${k}" data-v="${k}"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[k]}</svg></span>${t}</a>`).join('');
     markNav();
     $('kNews').innerHTML = `${total}<small>건</small>`;
-    $('kNewsFoot').textContent = `${SECTIONS.filter(s=>sec(s.key).items.length).length}개 분야 · 리더 발언 ${vc}건`;
+    $('kNewsFoot').textContent = `고수 인사이트 ${vc}건 · 새 도구 ${(issue?.radar||[]).length}건`;
     $('genInfo').textContent = issue ? `최근 발행 ${issue.generated_at||issue.date}` : '아직 발행 전';
   }
 
   function renderHome(){
-    $('brief').innerHTML = briefHtml();
+    const bf = issue?.briefing;
+    $('homeBrief').innerHTML = bf ? `<a class="hb" href="#newsletter"><div class="label">${fmtDate(issue.date)} 아침 보고</div><h3>${esc(bf.headline)}</h3><p>${esc(bf.opening)}</p>
+        <ul>${bf.stories.slice(0,3).map(x=>`<li><span>${esc(x.kicker)}</span>${esc(x.title)}</li>`).join('')}</ul></a>`
+      : `<div class="card lav brief"><div class="label">오늘의 3줄</div><ol>${briefHtml()}</ol></div>`;
     $('mini').innerHTML = SECTIONS.map(s=>`<a href="#newsletter/${s.key}"><div class="m-t"><span class="dot" style="background:${s.color}"></span>${s.title}</div><div class="m-v">${sec(s.key).items.length}<small>건</small></div></a>`).join('');
   }
 
-  // 뉴스레터: 전체 탭 + 분야별 탭(각각 별도 페이지, #newsletter/<분야>)
+  /* ---------- 비서 브리핑 ---------- */
+  const DIR = {up:['↗','오름세'],down:['↘','내림세'],flat:['→','보합'],mixed:['↕','엇갈림']};
+  const FLOW = {economy:'경기',rates:'금리·환율',stocks:'주식',tech:'AI·기술'};
+  const KIND = {service:'새 서비스',skill:'스킬·플러그인',model:'새 모델',tech:'기술'};
+  const KC = ['#D8ED7B','#C9BBF2','#F6B5B3','#F0D79E','#AEE0D2'];
+  const PRESS = {'yna.co.kr':'연합뉴스','mk.co.kr':'매일경제','etnews.com':'전자신문','hankyung.com':'한국경제','cnbc.com':'CNBC','bloomberg.com':'블룸버그','techcrunch.com':'테크크런치','scmp.com':'SCMP','semianalysis.com':'SemiAnalysis','paulkrugman.substack.com':'폴 크루그먼','x.com':'X','reddit.com':'레딧','news.google.com':'구글 뉴스'};
+  const host = u => { try{ return new URL(u).hostname.replace(/^www\./,''); }catch(e){ return '출처'; } };
+  const link = (u,t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
+  function sourceName(u){
+    for(const x of [...(issue.sections||[]).flatMap(x=>x.items), ...(issue.voices||[]).map(v=>({url:v.url,source:v.source==='X'?v.person+' (X)':v.source})), ...(issue.radar||[])]) if(x.url===u && x.source) return x.source;
+    const h = host(u); return PRESS[Object.keys(PRESS).find(d=>h===d||h.endsWith('.'+d))] || h;
+  }
+  function spark(v, cls){
+    const lo=Math.min(...v), span=(Math.max(...v)-lo)||1, pt=v.map((y,i)=>`${(i/(v.length-1)*100).toFixed(1)},${(31-(y-lo)/span*28).toFixed(1)}`);
+    return `<svg viewBox="0 0 100 34" preserveAspectRatio="none" class="${cls}" aria-hidden="true"><polyline points="${pt.join(' ')}" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+  }
+  function marketStrip(){
+    const mk = issue.markets||[]; if(!mk.length) return '';
+    const cls = n => n>0?'up':n<0?'dn':'', f = (n,m) => `<span class="${cls(n)}">${n>0?'+':''}${m.change_unit?n.toFixed(2)+m.change_unit:n.toFixed(1)+'%'}</span>`;
+    const asof = mk.map(m=>m.asof).sort().pop();
+    return `<div class="mk" tabindex="0" role="group" aria-label="증시 흐름">${mk.map(m=>`<div><div class="nm">${esc(m.name)}</div><div class="vl">${m.close.toLocaleString('ko-KR',{maximumFractionDigits:2})}<small>${esc(m.unit)}</small></div>
+      ${spark(m.spark,cls(m.m1))}<div class="ch"><span>1주 ${f(m.d5,m)}</span><span>한 달 ${f(m.m1,m)}</span></div></div>`).join('')}</div>
+      <div class="mk-note">${fmtDate(asof)} 종가 기준 · 선은 최근 한 달 · 네이버 금융</div>`;
+  }
+  const guru = (v,i) => `<article class="guru"><div class="tp">${esc(v.topic||'')}</div><blockquote>${esc(v.quote)}</blockquote>
+      <div class="in">${esc(v.insight||v.context||'')}</div>
+      <div class="by"><span class="avatar" style="background:${KC[i%5]}">${esc((v.person||'?').trim().slice(0,1))}</span><div><b>${esc(v.person)}</b><span>${esc(v.role||'')}</span></div>${v.url?link(v.url,(v.source||'원문')+(v.date?' · '+v.date:'')):''}</div>
+      ${v.original?`<details><summary>원문 보기</summary><p lang="en">${esc(v.original)}</p></details>`:''}</article>`;
+  const gurus = vs => vs.length ? `<div class="gurus">${vs.map(guru).join('')}</div>` : '<div class="card empty">오늘은 소개할 만한 새 인사이트가 없어요.</div>';
+  const tools = rs => rs.length ? `<div class="radar">${rs.map(t=>`<a class="tool" href="${esc(t.url)}" target="_blank" rel="noopener"><span class="kd">${esc(KIND[t.kind]||'')}</span><h4>${esc(t.name)}</h4><p>${esc(t.what)}</p><p class="us">${esc(t.use)}</p><span class="so">${esc(t.source||host(t.url))}</span></a>`).join('')}</div>` : '<div class="card empty">오늘은 써볼 만한 새 도구가 없어요.</div>';
+  const part = (title,desc,body) => `<section class="bf-part"><div class="sec-title"><div><h2>${title}</h2><p>${desc}</p></div></div>${body}</section>`;
+  function briefingPage(parts){
+    const b = issue.briefing, vs = issue.voices||[], rs = issue.radar||[];
+    const chars = [b.opening,...b.stories.flatMap(x=>[...x.body,x.take])].join('').length;
+    return `<header class="bf-hero"><div class="bf-meta"><b>${fmtDate(issue.date)} 아침 보고</b><span>읽는 데 약 ${Math.max(1,Math.round(chars/500))}분</span></div>
+        <h2>${esc(b.headline)}</h2><p>${esc(b.opening)}</p></header>
+      ${marketStrip()}
+      <div class="bf-cols"><div>${b.stories.map((x,i)=>`<article class="story" style="--kc:${KC[i%5]}"><span class="k">${esc(x.kicker)}</span><h3>${esc(x.title)}</h3>
+          ${x.body.map(p=>`<p>${esc(p)}</p>`).join('')}<div class="take"><b>그래서 대표님은</b>${esc(x.take)}</div>
+          <div class="refs">${x.refs.map(u=>link(u,sourceName(u))).join('')}</div></article>`).join('')}</div>
+        <aside class="rail"><div><h3>지금 흐름</h3>${b.flows.map(x=>`<div class="flow"><div>${FLOW[x.key]||''}<span class="d">${DIR[x.dir]?.join(' ')||''}</span></div><p>${esc(x.line)}</p></div>`).join('')}</div>
+          ${b.watch?.length?`<div><h3>챙겨볼 일정</h3>${b.watch.map(w=>`<div class="wt"><span>${esc(w.when)}</span><b>${esc(w.what)}</b><p>${esc(w.why)}</p></div>`).join('')}</div>`:''}</aside></div>
+      ${rs.length?part('새로 나온 도구','써볼 만하거나 흐름을 바꿀 만한 것만 골랐어요.',tools(rs)):''}
+      ${vs.length?part('고수들의 인사이트','연구자·엔지니어·분석가·투자자가 요즘 하는 생각이에요.',gurus(vs)):''}
+      ${part('분야별로 더 보기','브리핑에서 다루지 못한 뉴스까지 모았어요.',`<div class="bf-more">${parts.filter(p=>p.news&&p.n).map(p=>`<a class="btn" href="#newsletter/${p.id}"><span class="dot" style="background:${p.color}"></span>${p.title} ${p.n}</a>`).join('')}</div>`)}`;
+  }
+  // 뉴스레터: 브리핑(#newsletter) + 인사이트·새 도구·분야별 탭(#newsletter/<탭>). 브리핑이 없던 예전 호는 전체 목록으로 보여준다
   function renderNewsletter(tab){
-    const vs = issue?.voices||[];
-    const parts = SECTIONS.map(s=>({id:s.key, title:s.title, color:s.color, desc:s.desc, n:sec(s.key).items.length, html:sectionBlock(s.key)}));
-    parts.push({id:'voices', title:'리더 발언', color:'#B8A5EC', desc:'AI·테크·경제 리더들이 최근 한 말 (원문 병기)', n:vs.length,
-      html: vs.length ? `<div class="voices">${vs.map(voiceCard).join('')}</div>` : '<div class="card empty">오늘 수집된 발언이 없어요.</div>'});
+    const vs = issue?.voices||[], rs = issue?.radar||[], bf = issue?.briefing;
+    const parts = [{id:'voices', title:'고수들의 인사이트', color:'#B8A5EC', desc:'AI·테크·경제 전문가들의 관점', n:vs.length, html:gurus(vs)}];
+    if(bf) parts.push({id:'radar', title:'새 도구', color:'#D8ED7B', desc:'새로 나온 AI 서비스·스킬·모델·기술', n:rs.length, html:tools(rs)});
+    const news = SECTIONS.map(s=>({id:s.key, title:s.title, color:s.color, desc:s.desc, n:sec(s.key).items.length, news:1, html:sectionBlock(s.key)}));
+    if(bf) parts.push(...news); else parts.unshift(...news);
     if(!parts.some(p=>p.id===tab)) tab = 'all';
-    const total = parts.reduce((a,p)=>a+p.n,0);
-    $('jump').innerHTML = `<a href="#newsletter" class="${tab==='all'?'on':''}">전체 ${total||''}</a>` +
+    $('jump').innerHTML = `<a href="#newsletter" class="${tab==='all'?'on':''}">${bf?'브리핑':'전체'}</a>` +
       parts.map(p=>`<a href="#newsletter/${p.id}" class="${tab===p.id?'on':''}">${p.title} ${p.n||''}</a>`).join('');
-    $('nlBriefWrap').hidden = tab!=='all';
-    $('nlBrief').innerHTML = briefHtml();
+    const on = $('jump').querySelector('.on'); requestAnimationFrame(()=>{ $('jump').scrollLeft = on.offsetLeft - 60; });
     const show = tab==='all' ? parts : parts.filter(p=>p.id===tab);
-    $('nlBody').innerHTML = show.map(p=>`<section class="nl-sec" style="margin-top:${tab==='all'?44:26}px">
+    $('nlBody').innerHTML = tab==='all' && bf ? briefingPage(parts)
+      : (tab==='all' ? `<div class="card lav brief" style="margin-top:22px"><div class="label">오늘의 3줄</div><ol>${briefHtml()}</ol></div>` : '') +
+        show.map(p=>`<section class="nl-sec" style="margin-top:${tab==='all'?44:26}px">
         <div class="sec-title"><div><h2><span class="dot lg" style="background:${p.color}"></span>${p.title}<span class="n">${p.n}건</span></h2><p>${esc(p.desc)}</p></div></div>
         ${p.html}</section>`).join('');
     return parts.find(p=>p.id===tab);
@@ -458,7 +649,7 @@ input[type=date].in{color-scheme:light;max-width:200px}
 
   /* ---------- notes: 목록(#kind) / 작성(#kind/new, #kind/<id>) ---------- */
   let nKind=null, nEditing=null, nMood='';
-  const saveNotes = (kind,arr) => localStorage.setItem('notes:'+kind, JSON.stringify(arr));
+  const saveNotes = (kind,arr) => { localStorage.setItem('notes:'+kind, JSON.stringify(arr)); sync(); };
   const uid = () => Date.now().toString(36)+Math.random().toString(36).slice(2,6);
   const draftKey = () => `draft:${nKind}:${nEditing||'new'}`;
   const stamp = t => new Date(t).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'});
@@ -481,16 +672,17 @@ input[type=date].in{color-scheme:light;max-width:200px}
     const flush = () => { if(half.length){ rows += half.length===2?`<div class="row2">${half.join('')}</div>`:half.join(''); half=[]; } };
     c.fields.forEach(f=>{ const h=fieldHtml(f, vals[f.k]); if(f.half){ half.push(h); if(half.length===2) flush(); } else { flush(); rows+=h; } }); flush();
     $('editor').innerHTML = `<div class="ed-head"><h3>${nEditing?'기록 수정':'새 기록'}</h3><span class="ed-state" id="edState">${restored?'임시 저장본을 불러왔어요':entry?.updated?'마지막 저장 '+stamp(entry.updated):''}</span></div>
-      <div class="vbox"><button type="button" class="mic" id="vRec">🎙 말로 기록하기</button><span class="vstat" id="vStat">누르고 말한 뒤 다시 누르면, Claude가 받아써서 항목별로 채워줘요.</span></div>
-      <details class="vtrans" id="vTrans" hidden><summary>받아쓴 원문 보기</summary><p id="vText"></p></details>
+      <div class="vbox"><button type="button" class="mic" id="vRec">${NO_MIC?'✨ Claude로 정리':'🎙 말로 기록하기'}</button><span class="vstat" id="vStat">${NO_MIC?'본문 칸에 키보드의 마이크로 말하듯 적고 누르면, 항목별로 나눠줘요.':'누르고 말한 뒤 다시 누르면, Claude가 받아써서 항목별로 채워줘요.'}</span></div>
+      <details class="vtrans" id="vTrans" hidden><summary>${NO_MIC?'정리 전 원문 보기':'받아쓴 원문 보기'}</summary><p id="vText"></p></details>
       <div class="fld"><label for="f-date">날짜</label><input class="in" type="date" id="f-date" value="${esc(vals.date||todayKey)}"></div>
       ${rows}
       <div class="ed-actions"><button class="btn primary" type="submit">저장</button><a class="btn ghost" href="#${kind}">취소</a><span class="sp"></span>${nEditing?'<button class="btn danger" type="button" id="edDel">삭제</button>':''}</div>`;
     $('editor').querySelectorAll('.moods button').forEach(b=>b.onclick=()=>{ nMood = nMood===b.dataset.m?'':b.dataset.m;
       $('editor').querySelectorAll('.moods button').forEach(x=>x.classList.toggle('on',x.dataset.m===nMood)); stashDraft(); });
     $('editor').oninput = stashDraft;
-    $('vRec').onclick = voiceToggle;
+    $('vRec').onclick = NO_MIC ? organizeBody : voiceToggle;
     if($('edDel')) $('edDel').onclick = () => { if(!confirmDel()) return;
+      const del=lsGet('deleted',{}); del[`${kind}/${nEditing}`]=Date.now(); localStorage.setItem('deleted',JSON.stringify(del));
       saveNotes(kind, notes(kind).filter(x=>x.id!==nEditing)); localStorage.removeItem(draftKey()); renderNav(); toast('삭제했어요'); location.hash = kind; };
     // 취소하면 임시 저장본도 버림
     $('editor').querySelector('a.ghost').onclick = () => localStorage.removeItem(draftKey());
@@ -498,7 +690,23 @@ input[type=date].in{color-scheme:light;max-width:200px}
   // 브라우저 confirm 대신 두 번 누르기로 삭제 확인
   function confirmDel(){ const b=$('edDel'); if(b.dataset.arm) return true; b.dataset.arm=1; b.textContent='한 번 더 누르면 삭제'; setTimeout(()=>{ if(b.isConnected){ delete b.dataset.arm; b.textContent='삭제'; } },3000); return false; }
   /* ---------- 음성 기록: PC의 음성 도우미(pipeline/voice_server.py)가 받아쓰기 + claude -p 정리 ---------- */
-  const VOICE = 'http://127.0.0.1:8770';
+  const VOICE = server ? 'api/voice' : 'http://127.0.0.1:8770';
+  // 폰에서 http 주소로 열면 브라우저가 마이크를 막는다 → 키보드 받아쓰기로 적은 글을 Claude가 정리
+  const NO_MIC = server && !navigator.mediaDevices?.getUserMedia;
+  async function organizeBody(){
+    const btn=$('vRec'), kind=nKind, gen=++recGen, form=readForm(), text=form.body;
+    if(!text){ vstat("'"+NOTES[kind].fields.find(f=>f.k==='body').label+"' 칸에 먼저 적어 주세요. 키보드의 마이크로 말해도 돼요.", true); $('f-body').focus(); return; }
+    btn.disabled=true; vstat('Claude가 항목별로 정리하는 중…');
+    try{
+      const {fields} = await vfetch('/organize',{method:'POST',headers:{'Content-Type':'application/json'},
+        body:JSON.stringify({kind, text, current:{...form, body:''}, today:form.date})});
+      if(gen!==recGen) return;
+      if(!fields.body) delete fields.body;                       // 적은 글이 사라지지 않게
+      $('vTrans').hidden=false; $('vText').textContent=text;
+      applyFields(fields); vstat('채웠어요. 내용을 확인하고 저장해 주세요.');
+    }catch(e){ if(gen===recGen) vstat('정리하지 못했어요. 적은 글은 그대로 있어요. ('+e.message+')', true); }
+    finally{ btn.disabled=false; }
+  }
   let rec = null, recChunks = [], recTimer = null, recStart = 0, recGen = 0;
   const vstat = (t, err) => { const el=$('vStat'); if(el){ el.textContent=t; el.classList.toggle('err',!!err); } };
   const vfetch = (path, opt={}, ms=200000) => { const c=new AbortController(); const t=setTimeout(()=>c.abort(),ms);
@@ -628,7 +836,7 @@ input[type=date].in{color-scheme:light;max-width:200px}
           localStorage.setItem(k, JSON.stringify([...map.values()])); }
         else if(k.startsWith('routine:')){ localStorage.setItem(k, JSON.stringify({...JSON.parse(v), ...JSON.parse(localStorage.getItem(k)||'{}')})); }
       });
-      toast(`백업을 불러왔어요 (기록 ${n}개 반영)`); if(nKind) showNotes(nKind); renderNav(); markNav(); updRoutine();
+      sync(); toast(`백업을 불러왔어요 (기록 ${n}개 반영)`); if(nKind) showNotes(nKind); renderNav(); markNav(); updRoutine();
     }catch(err){ toast('백업 파일을 읽지 못했어요'); }
     e.target.value='';
   };
@@ -645,7 +853,7 @@ input[type=date].in{color-scheme:light;max-width:200px}
       $('pageTitle').textContent='뉴스레터';
       const cur = renderNewsletter(sub||'all'); $('view-newsletter').classList.add('show');
       $('pageTitle').textContent = cur ? `뉴스레터 · ${cur.title}` : '뉴스레터';
-      $('pageSub').textContent = cur ? `${dateTxt} · ${cur.desc}` : `${dateTxt} · 6개 분야 + 리더 발언 전체`;
+      $('pageSub').textContent = cur ? `${dateTxt} · ${cur.desc}` : dateTxt;
       window.scrollTo(0,0); return;
     }
     if(NOTES[v] && sub){
@@ -665,17 +873,25 @@ input[type=date].in{color-scheme:light;max-width:200px}
     }
     window.scrollTo(0,0);
   }
-  window.addEventListener('hashchange',route);
+  // 폰 연결 QR(#key=...)로 들어오면 키를 주소에서 지우고 연결한다
+  function takeKey(){
+    const m = /^#key=(.+)$/.exec(location.hash); if(!m) return false;
+    history.replaceState(null,'',location.pathname);
+    if(server) login(decodeURIComponent(m[1])); return true;
+  }
+  window.addEventListener('hashchange',()=>{ takeKey(); route(); });
 
   function open(date){
     const url = SAMPLE ? 'news/sample.json' : `news/${date}.json`;
     return fetch(url+bust).then(r=>r.json()).then(d=>{issue=d; renderNav(); route();});
   }
+  if(!takeKey()) sync();
   if(SAMPLE){ $('sampleBanner').hidden=false; $('archive').innerHTML='<option>예시 데이터</option>'; open(); }
   else fetch('news/index.json'+bust).then(r=>r.ok?r.json():{dates:[]}).catch(()=>({dates:[]})).then(idx=>{
     const dates=(idx.dates||[]).slice().sort().reverse();
     $('archive').innerHTML = dates.length ? dates.map(d=>`<option value="${d}">${d}${d===todayKey?' (오늘)':''}</option>`).join('') : '<option>발행 전</option>';
     $('archive').onchange=()=>open($('archive').value);
+    knownIssue = dates[0]||'';
     if(dates.length) open(dates[0]); else { renderNav(); route(); }
   });
 })();

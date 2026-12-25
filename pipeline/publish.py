@@ -17,6 +17,8 @@ cand = json.loads((WORK / "candidates.json").read_text(encoding="utf-8"))
 social_p = WORK / "social.json"
 social = json.loads(social_p.read_text(encoding="utf-8")) if social_p.exists() else {}
 draft["coverage"] = {**cand.get("coverage", {}), **social.get("coverage", {})}
+mk_p = WORK / "markets.json"      # 증시 숫자는 모델을 거치지 않고 수집본을 그대로 싣는다
+draft["markets"] = json.loads(mk_p.read_text(encoding="utf-8")) if mk_p.exists() else []
 for s in draft["sections"]:
     for it in s["items"]:
         it.pop("cid", None)
@@ -40,7 +42,7 @@ for s in draft["sections"]:
     for it in s["items"]:
         seen["urls"][it["url"]] = DATE
         seen["slugs"][it["slug"]] = {"date": DATE, "title": it["title"]}
-for v in draft.get("voices", []):
+for v in draft.get("voices", []) + draft.get("radar", []):
     seen["urls"][v["url"]] = DATE
 old = (datetime.strptime(DATE, "%Y-%m-%d") - timedelta(days=SEEN_DAYS)).strftime("%Y-%m-%d")
 seen["urls"] = {u: d for u, d in seen["urls"].items() if d >= old}

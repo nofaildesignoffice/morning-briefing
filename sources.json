@@ -1,79 +1,246 @@
 {
-  "_note": "뉴스레터 수집 출처 정본. why = 왜 보는지(선별 기준). type: official|news|community|video|person. 수정하면 다음 날 7시 발행부터 반영.",
+  "_note": "뉴스레터 수집 출처 정본. why = 왜 보는지(선별 기준). type: official|news|community|video|person. 수정하면 다음 발행(매일 06:30)부터 반영. interests = 브리핑이 우선할 관심사.",
+  "interests": [
+    "새로 나온 AI 서비스·도구·스킬과 실제 쓸모",
+    "AI·테크 기술의 발전 방향",
+    "경기와 경제의 큰 흐름",
+    "국내·미국 주식의 흐름과 그 이유",
+    "AI·테크·투자 전문가들의 관점과 인사이트",
+    "홈페이지 제작·AI 검색 최적화(AEO/GEO)·마케팅 사업에 주는 영향"
+  ],
   "lookback_hours": 36,
   "sections": {
     "kr": {
-      "title": "국내 경제", "cap": 5,
+      "title": "국내 경제",
+      "cap": 5,
       "rss": [
-        {"name": "한국은행 보도자료", "url": "https://www.bok.or.kr/portal/bbs/B0000338/news.rss?menuNo=200761", "type": "official", "why": "금리·통화정책 1차 발표"},
-        {"name": "한국은행 경제통계", "url": "https://www.bok.or.kr/portal/bbs/P0000559/news.rss?menuNo=200690", "type": "official", "why": "물가·성장률 등 지표 원자료"},
-        {"name": "연합뉴스 경제", "url": "https://www.yna.co.kr/rss/economy.xml", "type": "news", "why": "속보성 높은 국내 경제 기본 피드"},
-        {"name": "한국경제", "url": "https://www.hankyung.com/feed/economy", "type": "news", "why": "기업·증시·정책 해설"},
-        {"name": "매일경제", "url": "https://www.mk.co.kr/rss/30100041/", "type": "news", "why": "경제 정책·부동산"},
-        {"name": "전자신문", "url": "https://rss.etnews.com/Section901.xml", "type": "news", "why": "IT·반도체·플랫폼 산업"}
+        {
+          "name": "한국은행 보도자료",
+          "url": "https://www.bok.or.kr/portal/bbs/B0000338/news.rss?menuNo=200761",
+          "type": "official",
+          "why": "금리·통화정책 1차 발표"
+        },
+        {
+          "name": "한국은행 경제통계",
+          "url": "https://www.bok.or.kr/portal/bbs/P0000559/news.rss?menuNo=200690",
+          "type": "official",
+          "why": "물가·성장률 등 지표 원자료"
+        },
+        {
+          "name": "연합뉴스 경제",
+          "url": "https://www.yna.co.kr/rss/economy.xml",
+          "type": "news",
+          "why": "속보성 높은 국내 경제 기본 피드"
+        },
+        {
+          "name": "한국경제",
+          "url": "https://www.hankyung.com/feed/economy",
+          "type": "news",
+          "why": "기업·증시·정책 해설"
+        },
+        {
+          "name": "매일경제",
+          "url": "https://www.mk.co.kr/rss/30100041/",
+          "type": "news",
+          "why": "경제 정책·부동산"
+        },
+        {
+          "name": "전자신문",
+          "url": "https://rss.etnews.com/Section901.xml",
+          "type": "news",
+          "why": "IT·반도체·플랫폼 산업"
+        }
       ],
       "gnews": []
     },
     "global": {
-      "title": "해외 경제", "cap": 5,
+      "title": "해외 경제",
+      "cap": 5,
       "rss": [
-        {"name": "Bloomberg Markets", "url": "https://feeds.bloomberg.com/markets/news.rss", "type": "news", "why": "글로벌 시장 핵심 헤드라인"},
-        {"name": "CNBC Top News", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html", "type": "news", "why": "미국 시장·기업 속보"},
-        {"name": "CNBC Economy", "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html", "type": "news", "why": "미국 거시지표·연준"}
+        {
+          "name": "Bloomberg Markets",
+          "url": "https://feeds.bloomberg.com/markets/news.rss",
+          "type": "news",
+          "why": "글로벌 시장 핵심 헤드라인"
+        },
+        {
+          "name": "CNBC Top News",
+          "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+          "type": "news",
+          "why": "미국 시장·기업 속보"
+        },
+        {
+          "name": "CNBC Economy",
+          "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
+          "type": "news",
+          "why": "미국 거시지표·연준"
+        }
       ],
       "gnews": [
-        {"q": "Federal Reserve OR inflation OR \"Treasury yields\" OR tariffs", "lang": "en", "why": "연준·물가·금리·관세 흐름"},
-        {"q": "China economy OR ECB OR \"Bank of Japan\" OR oil prices", "lang": "en", "why": "중국·유럽·일본·원자재"}
+        {
+          "q": "Federal Reserve OR inflation OR \"Treasury yields\" OR tariffs",
+          "lang": "en",
+          "why": "연준·물가·금리·관세 흐름"
+        },
+        {
+          "q": "China economy OR ECB OR \"Bank of Japan\" OR oil prices",
+          "lang": "en",
+          "why": "중국·유럽·일본·원자재"
+        }
       ]
     },
     "ai": {
-      "title": "AI", "cap": 6,
+      "title": "AI",
+      "cap": 6,
       "rss": [
-        {"name": "OpenAI News", "url": "https://openai.com/news/rss.xml", "type": "official", "why": "OpenAI 1차 발표"},
-        {"name": "Anthropic News", "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml", "type": "official", "why": "Anthropic 1차 발표(미러 피드)"},
-        {"name": "Google DeepMind", "url": "https://deepmind.google/blog/rss.xml", "type": "official", "why": "DeepMind 연구·제품"},
-        {"name": "Google AI Blog", "url": "https://blog.google/technology/ai/rss/", "type": "official", "why": "Gemini·구글 검색 AI 변화(AEO 직결)"},
-        {"name": "Hugging Face Blog", "url": "https://huggingface.co/blog/feed.xml", "type": "official", "why": "오픈소스 모델·도구"},
-        {"name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "type": "news", "why": "AI 스타트업·투자"},
-        {"name": "GeekNews", "url": "https://news.hada.io/rss/news", "type": "community", "why": "국내 개발자 커뮤니티가 고른 기술 화제"}
+        {
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/rss.xml",
+          "type": "official",
+          "why": "OpenAI 1차 발표"
+        },
+        {
+          "name": "Anthropic News",
+          "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+          "type": "official",
+          "why": "Anthropic 1차 발표(미러 피드)"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/rss.xml",
+          "type": "official",
+          "why": "DeepMind 연구·제품"
+        },
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/technology/ai/rss/",
+          "type": "official",
+          "why": "Gemini·구글 검색 AI 변화(AEO 직결)"
+        },
+        {
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co/blog/feed.xml",
+          "type": "official",
+          "why": "오픈소스 모델·도구"
+        },
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+          "type": "news",
+          "why": "AI 스타트업·투자"
+        },
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/rss/news",
+          "type": "community",
+          "why": "국내 개발자 커뮤니티가 고른 기술 화제"
+        }
       ],
       "gnews": [
-        {"q": "OpenAI OR Anthropic OR Gemini OR \"AI model\" launch", "lang": "en", "why": "주요 모델 출시·빅테크 동향"},
-        {"q": "\"AI search\" OR \"AI Overviews\" OR \"AI Mode\" OR ChatGPT search", "lang": "en", "why": "AI 검색 변화 → 노페일 AEO/GEO 사업 직결"},
-        {"q": "생성형 AI 기업 출시 OR AI 에이전트", "lang": "ko", "why": "국내 AI 동향"}
+        {
+          "q": "OpenAI OR Anthropic OR Gemini OR \"AI model\" launch",
+          "lang": "en",
+          "why": "주요 모델 출시·빅테크 동향"
+        },
+        {
+          "q": "\"AI search\" OR \"AI Overviews\" OR \"AI Mode\" OR ChatGPT search",
+          "lang": "en",
+          "why": "AI 검색 변화 → 노페일 AEO/GEO 사업 직결"
+        },
+        {
+          "q": "생성형 AI 기업 출시 OR AI 에이전트",
+          "lang": "ko",
+          "why": "국내 AI 동향"
+        }
       ],
-      "hn": {"query": "AI OR LLM OR OpenAI OR Anthropic OR Claude OR GPT OR Gemini", "min_points": 150, "why": "개발자·업계 전문가가 주목한 AI 화제"}
+      "hn": {
+        "query": "AI OR LLM OR OpenAI OR Anthropic OR Claude OR GPT OR Gemini",
+        "min_points": 150,
+        "why": "개발자·업계 전문가가 주목한 AI 화제"
+      }
     },
     "china": {
-      "title": "중국 AI", "cap": 4,
+      "title": "중국 AI",
+      "cap": 4,
       "rss": [
-        {"name": "SCMP Tech", "url": "https://www.scmp.com/rss/320663/feed", "type": "news", "why": "중국 테크 산업 영문 보도"}
+        {
+          "name": "SCMP Tech",
+          "url": "https://www.scmp.com/rss/320663/feed",
+          "type": "news",
+          "why": "중국 테크 산업 영문 보도"
+        }
       ],
       "gnews": [
-        {"q": "DeepSeek OR Qwen OR Kimi OR Moonshot OR Zhipu OR MiniMax OR \"ByteDance AI\" OR \"Baidu Ernie\"", "lang": "en", "why": "중국 AI 모델·기업"},
-        {"q": "중국 AI OR 딥시크 OR 알리바바 AI", "lang": "ko", "why": "국내 보도 관점의 중국 AI"}
+        {
+          "q": "DeepSeek OR Qwen OR Kimi OR Moonshot OR Zhipu OR MiniMax OR \"ByteDance AI\" OR \"Baidu Ernie\"",
+          "lang": "en",
+          "why": "중국 AI 모델·기업"
+        },
+        {
+          "q": "중국 AI OR 딥시크 OR 알리바바 AI",
+          "lang": "ko",
+          "why": "국내 보도 관점의 중국 AI"
+        }
       ]
     },
     "physical": {
-      "title": "피지컬 AI", "cap": 4,
+      "title": "피지컬 AI",
+      "cap": 4,
       "rss": [
-        {"name": "NVIDIA Blog", "url": "https://blogs.nvidia.com/feed/", "type": "official", "why": "GR00T·Cosmos 등 로봇 플랫폼 발표"},
-        {"name": "IEEE Spectrum Robotics", "url": "https://spectrum.ieee.org/feeds/topic/robotics.rss", "type": "news", "why": "검증된 로보틱스 전문 매체"}
+        {
+          "name": "NVIDIA Blog",
+          "url": "https://blogs.nvidia.com/feed/",
+          "type": "official",
+          "why": "GR00T·Cosmos 등 로봇 플랫폼 발표"
+        },
+        {
+          "name": "IEEE Spectrum Robotics",
+          "url": "https://spectrum.ieee.org/feeds/topic/robotics.rss",
+          "type": "news",
+          "why": "검증된 로보틱스 전문 매체"
+        }
       ],
       "gnews": [
-        {"q": "humanoid robot OR \"physical AI\" OR \"Figure AI\" OR Unitree OR \"Boston Dynamics\" OR \"Physical Intelligence\"", "lang": "en", "why": "휴머노이드·로봇 파운데이션 모델"},
-        {"q": "휴머노이드 OR 피지컬 AI OR 로봇 레인보우로보틱스 OR 두산로보틱스", "lang": "ko", "why": "국내 로봇 산업"}
+        {
+          "q": "humanoid robot OR \"physical AI\" OR \"Figure AI\" OR Unitree OR \"Boston Dynamics\" OR \"Physical Intelligence\"",
+          "lang": "en",
+          "why": "휴머노이드·로봇 파운데이션 모델"
+        },
+        {
+          "q": "휴머노이드 OR 피지컬 AI OR 로봇 레인보우로보틱스 OR 두산로보틱스",
+          "lang": "ko",
+          "why": "국내 로봇 산업"
+        }
       ]
     },
     "musk": {
-      "title": "테슬라·스페이스X", "cap": 4,
+      "title": "테슬라·스페이스X",
+      "cap": 4,
       "rss": [
-        {"name": "Teslarati", "url": "https://www.teslarati.com/feed/", "type": "news", "why": "테슬라·스페이스X 밀착 보도(우호 성향)"},
-        {"name": "Electrek", "url": "https://electrek.co/feed/", "type": "news", "why": "테슬라 비판적 시각(교차 확인용)"}
+        {
+          "name": "Teslarati",
+          "url": "https://www.teslarati.com/feed/",
+          "type": "news",
+          "why": "테슬라·스페이스X 밀착 보도(우호 성향)"
+        },
+        {
+          "name": "Electrek",
+          "url": "https://electrek.co/feed/",
+          "type": "news",
+          "why": "테슬라 비판적 시각(교차 확인용)"
+        }
       ],
       "gnews": [
-        {"q": "Tesla OR SpaceX OR Starship OR Starlink OR Optimus OR robotaxi", "lang": "en", "why": "머스크 기업 주요 이슈"},
-        {"q": "테슬라 OR 스페이스X OR 스타링크", "lang": "ko", "why": "국내 보도·주가 영향"}
+        {
+          "q": "Tesla OR SpaceX OR Starship OR Starlink OR Optimus OR robotaxi",
+          "lang": "en",
+          "why": "머스크 기업 주요 이슈"
+        },
+        {
+          "q": "테슬라 OR 스페이스X OR 스타링크",
+          "lang": "ko",
+          "why": "국내 보도·주가 영향"
+        }
       ]
     }
   },
@@ -120,6 +287,102 @@
     {"handle": "elonmusk", "name": "일론 머스크", "role": "테슬라·스페이스X CEO", "section": "musk"},
     {"handle": "NickTimiraos", "name": "닉 티미라오스", "role": "WSJ 연준 담당 기자", "section": "global"},
     {"handle": "elerianm", "name": "모하메드 엘에리언", "role": "경제학자", "section": "global"},
-    {"handle": "RayDalio", "name": "레이 달리오", "role": "브리지워터 창업자", "section": "global"}
-  ]
+    {"handle": "RayDalio", "name": "레이 달리오", "role": "브리지워터 창업자", "section": "global"},
+    {"handle": "swyx", "name": "swyx", "role": "AI 엔지니어링 전문가", "section": "ai"},
+    {"handle": "emollick", "name": "이선 몰릭", "role": "와튼스쿨 교수", "section": "ai"},
+    {"handle": "levie", "name": "애런 레비", "role": "Box CEO", "section": "ai"},
+    {"handle": "bcherny", "name": "보리스 체르니", "role": "Claude Code 개발자", "section": "ai"},
+    {"handle": "alexalbert__", "name": "알렉스 앨버트", "role": "Anthropic", "section": "ai"},
+    {"handle": "steipete", "name": "피터 스타인버거", "role": "개발자·창업자", "section": "ai"},
+    {"handle": "danshipper", "name": "댄 시퍼", "role": "Every 창업자", "section": "ai"},
+    {"handle": "rauchg", "name": "기예르모 라우치", "role": "Vercel CEO", "section": "ai"},
+    {"handle": "amasad", "name": "암자드 마사드", "role": "Replit CEO", "section": "ai"},
+    {"handle": "garrytan", "name": "게리 탄", "role": "Y Combinator CEO", "section": "ai"},
+    {"handle": "fchollet", "name": "프랑수아 숄레", "role": "AI 연구자·Keras 창시자", "section": "ai"},
+    {"handle": "natolambert", "name": "네이선 램버트", "role": "AI 연구자", "section": "ai"},
+    {"handle": "rasbt", "name": "세바스찬 라시카", "role": "LLM 연구 엔지니어", "section": "ai"},
+    {"handle": "hwchase17", "name": "해리슨 체이스", "role": "LangChain CEO", "section": "ai"},
+    {"handle": "benthompson", "name": "벤 톰프슨", "role": "테크 전략 분석가", "section": "ai"},
+    {"handle": "benedictevans", "name": "베네딕트 에번스", "role": "테크 분석가", "section": "ai"},
+    {"handle": "dylan522p", "name": "딜런 파텔", "role": "SemiAnalysis 창업자·반도체 분석가", "section": "global"},
+    {"handle": "LizAnnSonders", "name": "리즈 앤 손더스", "role": "찰스슈왑 수석 투자전략가", "section": "global"},
+    {"handle": "lisaabramowicz1", "name": "리사 아브라모위츠", "role": "블룸버그 금융시장 앵커", "section": "global"},
+    {"handle": "charliebilello", "name": "찰리 빌렐로", "role": "시장 데이터 분석가", "section": "global"}
+  ],
+  "experts": [
+    {"name": "Simon Willison", "person": "사이먼 윌리슨", "role": "개발자·Django 공동 창시자", "topic": "AI 실무", "url": "https://simonwillison.net/atom/entries/", "why": "새 모델·도구를 직접 써보고 쓰는 실무 분석"},
+    {"name": "One Useful Thing", "person": "이선 몰릭", "role": "와튼스쿨 교수", "topic": "AI 활용", "url": "https://www.oneusefulthing.org/feed", "why": "AI가 일과 조직을 바꾸는 방식에 대한 실험과 연구"},
+    {"name": "Latent Space", "person": "swyx·알레시오 파넬리", "role": "AI 엔지니어링 전문 매체 운영자", "topic": "AI 기술", "url": "https://www.latent.space/feed", "why": "AI 엔지니어 업계의 흐름과 현업 인터뷰"},
+    {"name": "Interconnects", "person": "네이선 램버트", "role": "AI 연구자", "topic": "AI 기술", "url": "https://www.interconnects.ai/feed", "why": "오픈 모델과 학습 방법의 방향"},
+    {"name": "Ahead of AI", "person": "세바스찬 라시카", "role": "LLM 연구 엔지니어", "topic": "AI 기술", "url": "https://magazine.sebastianraschka.com/feed", "why": "모델 구조와 논문을 풀어주는 해설"},
+    {"name": "Import AI", "person": "잭 클라크", "role": "Anthropic 공동 창업자", "topic": "AI 정책·연구", "url": "https://importai.substack.com/feed", "why": "연구와 정책을 잇는 관점"},
+    {"name": "Zvi Mowshowitz", "person": "즈비 모쇼위츠", "role": "AI 분석 칼럼니스트", "topic": "AI 동향", "url": "https://thezvi.substack.com/feed", "why": "한 주의 AI 이슈를 촘촘히 비판적으로 정리", "max": 2},
+    {"name": "Andrej Karpathy", "person": "안드레이 카파시", "role": "AI 연구자", "topic": "AI 기술", "url": "https://karpathy.bearblog.dev/feed/", "why": "AI 패러다임 변화에 대한 1차 관점"},
+    {"name": "Hamel Husain", "person": "하멜 후세인", "role": "AI 엔지니어·컨설턴트", "topic": "AI 실무", "url": "https://hamel.dev/index.xml", "why": "AI 제품을 평가하고 개선하는 실무"},
+    {"name": "Eugene Yan", "person": "유진 얀", "role": "AI 엔지니어", "topic": "AI 실무", "url": "https://eugeneyan.com/rss/", "why": "실서비스 AI 설계 경험"},
+    {"name": "Stratechery", "person": "벤 톰프슨", "role": "테크 전략 분석가", "topic": "테크 전략", "url": "https://stratechery.com/feed/", "why": "빅테크 전략과 사업 구조 분석"},
+    {"name": "Benedict Evans", "person": "베네딕트 에번스", "role": "테크 분석가", "topic": "테크 전략", "url": "https://www.ben-evans.com/benedictevans?format=rss", "why": "기술 전환을 큰 그림으로 보는 시각"},
+    {"name": "SemiAnalysis", "person": "딜런 파텔 팀", "role": "반도체 전문 분석가", "topic": "반도체·주식", "url": "https://newsletter.semianalysis.com/feed", "why": "AI 반도체·데이터센터 투자 흐름"},
+    {"name": "The Pragmatic Engineer", "person": "게르게이 오로스", "role": "소프트웨어 엔지니어링 분석가", "topic": "테크 업계", "url": "https://newsletter.pragmaticengineer.com/feed", "why": "개발 업계와 채용·도구 변화"},
+    {"name": "Lenny's Newsletter", "person": "레니 라치츠키", "role": "프로덕트 전문가", "topic": "제품·사업", "url": "https://www.lennysnewsletter.com/feed", "why": "제품·성장 고수들의 구체적인 방법"},
+    {"name": "a16z", "person": "a16z 파트너들", "role": "벤처투자사", "topic": "테크 투자", "url": "https://www.a16z.news/feed", "why": "투자자가 보는 다음 시장"},
+    {"name": "ChinaTalk", "person": "조던 슈나이더", "role": "중국 테크 분석가", "topic": "중국·반도체", "url": "https://www.chinatalk.media/feed", "why": "중국 AI와 미중 기술 경쟁"},
+    {"name": "Noahpinion", "person": "노아 스미스", "role": "경제학자·칼럼니스트", "topic": "경제", "url": "https://www.noahpinion.blog/feed", "why": "기술과 경제를 함께 보는 해설"},
+    {"name": "Paul Krugman", "person": "폴 크루그먼", "role": "노벨경제학상 수상 경제학자", "topic": "경제", "url": "https://paulkrugman.substack.com/feed", "why": "거시경제와 정책 해설", "max": 2},
+    {"name": "Calculated Risk", "person": "빌 맥브라이드", "role": "경기 지표 분석가", "topic": "경기", "url": "https://calculatedrisk.substack.com/feed", "why": "주택·고용 지표로 읽는 경기", "max": 2},
+    {"name": "Aswath Damodaran", "person": "애스워드 다모다란", "role": "뉴욕대 교수·기업가치 평가 권위자", "topic": "주식", "url": "https://aswathdamodaran.substack.com/feed", "why": "시장과 종목 가치 평가"},
+    {"name": "Net Interest", "person": "마크 루빈스타인", "role": "금융 분석가", "topic": "주식·금융", "url": "https://www.netinterest.co/feed", "why": "금융 산업의 구조 변화"},
+    {"name": "Kyla Scanlon", "person": "카일라 스캔런", "role": "경제 해설가", "topic": "경제", "url": "https://kyla.substack.com/feed", "why": "체감 경기와 지표의 간극"},
+    {"name": "Dwarkesh Podcast", "person": "드와케시 파텔", "role": "AI 전문 인터뷰어", "topic": "AI 기술", "url": "https://www.dwarkesh.com/feed", "why": "AI 연구자 심층 인터뷰(대담자 발언 확인)"},
+    {"name": "No Priors", "person": "세라 궈·엘라드 길", "role": "AI 전문 투자자", "topic": "AI 투자", "url": "https://feeds.megaphone.fm/nopriors", "why": "AI 창업자·투자자 대담", "home": "https://www.no-priors.com/", "format": "팟캐스트", "max": 2},
+    {"name": "Training Data", "person": "세쿼이아 캐피털", "role": "벤처투자사", "topic": "AI 투자", "url": "https://feeds.megaphone.fm/trainingdata", "why": "AI 창업자 인터뷰", "home": "https://www.sequoiacap.com/series/training-data/", "format": "팟캐스트", "max": 2},
+    {"name": "Unsupervised Learning", "person": "제이컵 에프런", "role": "레드포인트 투자자", "topic": "AI 투자", "url": "https://feeds.simplecast.com/dOSE_bdP", "why": "AI 현업 리더 대담", "format": "팟캐스트", "max": 2},
+    {"name": "The MAD Podcast", "person": "맷 터크", "role": "FirstMark 투자자", "topic": "AI 투자", "url": "https://anchor.fm/s/f2ee4948/podcast/rss", "why": "데이터·AI 업계 흐름", "format": "팟캐스트", "max": 2},
+    {"name": "AI & I", "person": "댄 시퍼", "role": "Every 창업자", "topic": "AI 활용", "url": "https://anchor.fm/s/ed1f5584/podcast/rss", "why": "AI로 일하는 사람들의 실제 방법", "format": "팟캐스트", "max": 2},
+    {"name": "All-In Podcast", "person": "차마스·제이슨·색스·프리드버그", "role": "실리콘밸리 투자자", "topic": "경제·테크", "url": "https://allinchamathjason.libsyn.com/rss", "why": "투자자가 보는 경제·테크 이슈", "format": "팟캐스트", "max": 2},
+    {"name": "Lex Fridman Podcast", "person": "렉스 프리드먼", "role": "AI 연구자·인터뷰어", "topic": "AI 기술", "url": "https://lexfridman.com/feed/podcast/", "why": "테크 거물 장편 인터뷰(대담자 발언 확인)", "format": "팟캐스트", "max": 2}
+  ],
+  "tools": {
+    "rss": [
+      {
+        "name": "Product Hunt",
+        "url": "https://www.producthunt.com/feed",
+        "type": "community",
+        "why": "오늘 새로 나온 서비스",
+        "max": 20
+      },
+      {
+        "name": "Claude Code 릴리스",
+        "url": "https://github.com/anthropics/claude-code/releases.atom",
+        "type": "official",
+        "why": "매일 쓰는 도구의 새 기능",
+        "max": 2
+      },
+      {
+        "name": "Codex 릴리스",
+        "url": "https://github.com/openai/codex/releases.atom",
+        "type": "official",
+        "why": "경쟁 코딩 도구의 새 기능",
+        "max": 2
+      },
+      {
+        "name": "GitHub 변경 기록",
+        "url": "https://github.blog/changelog/feed/",
+        "type": "official",
+        "why": "개발 도구 변화",
+        "max": 5
+      }
+    ],
+    "github": {
+      "queries": [
+        "llm",
+        "ai agent",
+        "claude skill",
+        "mcp"
+      ],
+      "days": 14,
+      "min_stars": 400,
+      "why": "빠르게 주목받는 새 AI 도구·스킬"
+    }
+  }
 }

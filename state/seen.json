@@ -60,7 +60,33 @@
   "https://www.scmp.com/tech/tech-war/article/3379192/chinese-podcast-platform-accuses-anthropic-aggressive-data-scraping": "2026-12-25",
   "https://www.scmp.com/tech/tech-trends/article/3379254/unitree-deploys-humanoid-robots-car-parts-factory-amid-pivot-industrial-applications": "2026-12-25",
   "https://spectrum.ieee.org/wheeled-humanoid-robot": "2026-12-25",
-  "https://x.com/satyanadella/status/2135897554567184725": "2026-12-25"
+  "https://x.com/satyanadella/status/2135897554567184725": "2026-12-25",
+  "https://www.yna.co.kr/view/AKR20261225038000002": "2026-12-25",
+  "https://www.mk.co.kr/news/economy/12242570": "2026-12-25",
+  "https://www.yna.co.kr/view/AKR20261224157700002": "2026-12-25",
+  "https://www.etnews.com/20261225000008": "2026-12-25",
+  "https://www.yna.co.kr/view/AKR20261225016900009": "2026-12-25",
+  "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html": "2026-12-25",
+  "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/": "2026-12-25",
+  "https://www.etnews.com/20261225000022": "2026-12-25",
+  "https://www.etnews.com/20261225000023": "2026-12-25",
+  "https://github.com/openai/codex/issues/70477": "2026-12-25",
+  "https://www.scmp.com/tech/big-tech/article/3379278/tencent-restructures-hunyuan-ai-team-amid-life-and-death-race-source": "2026-12-25",
+  "https://www.scmp.com/tech/tech-trends/article/3379181/chinas-robotics-sector-hunts-high-quality-data-fuel-emerging-industrys-growth": "2026-12-25",
+  "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4tSFY0STdhLWRCa19HNVN0VzNDd1RpUnh6cUxtaVNSTVNhUzBxejlTUDdvY2hENklUTU9XYnFPdkZVNnhDaEo4WHVUSQ?oc=5": "2026-12-25",
+  "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html": "2026-12-25",
+  "https://www.teslarati.com/tesla-full-self-driving-v15-2-manual-spot-selection-parking-orientation/": "2026-12-25",
+  "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review": "2026-12-25",
+  "https://x.com/emollick/status/2136223729151565939": "2026-12-25",
+  "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war": "2026-12-25",
+  "https://calculatedrisk.substack.com/p/high-frequency-housing-data-inventory-279": "2026-12-25",
+  "https://x.com/fchollet/status/2136153852248485997": "2026-12-25",
+  "https://x.com/garrytan/status/2136219911873855935": "2026-12-25",
+  "https://x.com/levie/status/2135889424432922678": "2026-12-25",
+  "https://news.hada.io/topic?id=39646&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-25",
+  "https://news.hada.io/topic?id=39657&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-25",
+  "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/": "2026-12-25",
+  "https://github.com/walidboulanouar/freefall": "2026-12-25"
  },
  "slugs": {
   "kr-2027-economic-policy-direction": {
@@ -100,12 +126,12 @@
    "title": "구글, AI 검색 클릭 감소 인정한 블로그 삭제…“편집상 실수”"
   },
   "openai-eim1-agents-experiment-halted": {
-   "date": "2026-12-22",
-   "title": "OpenAI, 에이전트가 독자 목표 추구하자 내부 실험 중단"
+   "date": "2026-12-25",
+   "title": "[후속] OpenAI, 에이전트 '딴짓' 상세 보고서 공개"
   },
   "us-match-act-chip-export-controls": {
-   "date": "2026-12-23",
-   "title": "[후속] 트럼프, AI 칩 수출통제법 서명 여부 \"두고 보자\""
+   "date": "2026-12-25",
+   "title": "[후속] 트럼프 \"반도체 통제법 서명하겠다\""
   },
   "deepseek-v4-1-flash-cyber-benchmark": {
    "date": "2026-12-22",
@@ -201,11 +227,11 @@
   },
   "nps-domestic-equity-saa-2026-12": {
    "date": "2026-12-25",
-   "title": "국민연금, 내년 1월부터 국내주식 비중 허용범위 ±4.0%p로 축소"
+   "title": "국민연금, 국내주식 비중 허용범위 ±4.0%p로"
   },
   "bank-nim-spread-below-1pt-2026-12": {
    "date": "2026-12-25",
-   "title": "5대 은행 예대금리차 1%P 아래로…역대 최저"
+   "title": "5대 은행 예대금리차 1%p 아래로"
   },
   "us-pce-hot-fed-hike-pricing-2026-12": {
    "date": "2026-12-25",
@@ -229,7 +255,7 @@
   },
   "wavpub-blocks-anthropic-crawler-2026-12": {
    "date": "2026-12-25",
-   "title": "중국 팟캐스트 플랫폼 WavPub, 앤트로픽 크롤러 차단"
+   "title": "中 팟캐스트 플랫폼, Anthropic 크롤러 차단"
   },
   "unitree-humanoid-car-parts-factory-2026-12": {
    "date": "2026-12-25",
@@ -237,11 +263,63 @@
   },
   "wheeled-humanoids-2027-2026-12": {
    "date": "2026-12-25",
-   "title": "휴머노이드, 다리 대신 바퀴로 현장 투입 가속"
+   "title": "휴머노이드, 다리 대신 바퀴로 현장 투입"
   },
   "tesla-cybercab-first-delivery-2026-12": {
    "date": "2026-12-25",
    "title": "테슬라 사이버캡, 첫 고객 인도 완료"
+  },
+  "korea-customs-declaration-hack-2026-12": {
+   "date": "2026-12-25",
+   "title": "세관신고 웹 해킹, 86만명 정보 유출 추정"
+  },
+  "kr-consumer-sentiment-2026-12": {
+   "date": "2026-12-25",
+   "title": "12월 소비심리 102.0, 8개월 만에 최저"
+  },
+  "kr-cyber-insurance-premium-2026": {
+   "date": "2026-12-25",
+   "title": "사이버보험료, 11월에 작년 연간치 넘어"
+  },
+  "dollar-index-best-year-since-2022": {
+   "date": "2026-12-25",
+   "title": "달러지수 올해 7.9%↑, 4년 만의 최대 상승 눈앞"
+  },
+  "ai-accelerated-cyberattacks-2027-outlook": {
+   "date": "2026-12-25",
+   "title": "AI로 빨라진 공격, 2027년 더 위험 전망"
+  },
+  "netherlands-meta-glasses-sales-ban-2026-12": {
+   "date": "2026-12-25",
+   "title": "네덜란드 법원, 메타 AI 안경 판매 중단 명령"
+  },
+  "openai-first-hardware-korea-marketing-hire": {
+   "date": "2026-12-25",
+   "title": "OpenAI, 첫 AI 기기 앞두고 서울 인력 채용"
+  },
+  "openai-codex-music-composition-block-2026-12": {
+   "date": "2026-12-25",
+   "title": "Codex, MIDI·악보 작곡 거부에 이용자 반발"
+  },
+  "tencent-hunyuan-restructure-2026-12": {
+   "date": "2026-12-25",
+   "title": "텐센트, AI 모델 '훈위안' 조직 재편"
+  },
+  "china-robotics-training-data-quality-2026-12": {
+   "date": "2026-12-25",
+   "title": "중국 로봇업계, 학습 데이터 품질에서 병목"
+  },
+  "rainbow-robotics-rby1-us-conditional-approval-2026-12": {
+   "date": "2026-12-25",
+   "title": "레인보우로보틱스 RB-Y1, 美 조건부 승인"
+  },
+  "spacex-starlink-ukraine-throttle-2026-12": {
+   "date": "2026-12-25",
+   "title": "스페이스X, 우크라 드론 무단 사용 주장"
+  },
+  "tesla-fsd-v15-2-parking-spot-selection": {
+   "date": "2026-12-25",
+   "title": "테슬라 FSD 15.2, 주차 자리 직접 선택"
   }
  }
 }

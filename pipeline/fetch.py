@@ -1,4 +1,4 @@
-"""1단계: 결정적 수집 (RSS · Google News · Hacker News · YouTube RSS).
+"""1단계: 결정적 수집 (RSS · Google News · Hacker News · YouTube RSS · 전문가 글/팟캐스트 · 새 도구).
 
 모델이 아니라 코드가 출처·날짜·URL을 확정한다. 결과: work/<date>/candidates.json
 사용: python pipeline/fetch.py [YYYY-MM-DD]
@@ -22,6 +22,9 @@ SRC = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
 NOW = datetime.now(timezone.utc)
 LOOKBACK = timedelta(hours=SRC.get("lookback_hours", 36))
 VIDEO_LOOKBACK = timedelta(hours=72)
+EXPERT_LOOKBACK = timedelta(hours=96)   # 긴 글·팟캐스트는 매일 나오지 않아 넉넉히 본다(이미 실은 URL은 seen이 거른다)
+EXPERT_TEXT = 1500                      # 후보에 싣는 본문 길이. 전문은 experts_text.json에 따로 둔다(발언 검증용)
+SECTION_CAP = {"experts": 60, "tools": 50}
 GNEWS_PER_QUERY = 15
 coverage = {}
 
@@ -78,6 +81,8 @@ def parse_feed(content):
             "published": it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date"),
             "snippet": clean(it.findtext("description"), 400),
             "outlet": clean(it.findtext("source")) or None,
+            "full": clean(it.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or it.findtext("description")),
+            "guid": (it.findtext("guid") or "").strip(),
         })
     for e in root.iter("{http://www.w3.org/2005/Atom}entry"):
         link = e.find("a:link[@rel='alternate']", ns)
@@ -90,6 +95,7 @@ def parse_feed(content):
             "published": e.findtext("a:published", namespaces=ns) or e.findtext("a:updated", namespaces=ns),
             "snippet": clean(desc, 400),
             "outlet": None,
+            "full": clean(e.findtext("a:content", namespaces=ns) or desc),
         })
     return out
 
@@ -219,6 +225,56 @@ def job_yt(y):
     return [mk(y["section"], name, "video", y["why"], it) for it in items]
 
 
+def job_expert(s):
+    """전문가 개인의 글·팟캐스트. 누가 쓴 글인지(person, role)를 후보에 함께 싣는다."""
+    r = get(s["url"])
+    name = f"전문가 {s['name']}"
+    if not r:
+        coverage[name] = "failed"
+        return []
+    try:
+        items = parse_feed(r.content)
+    except ET.ParseError:
+        coverage[name] = "failed(parse)"
+        return []
+    for it in items:   # 팟캐스트는 <link>가 없거나 음성 파일일 수 있다
+        if not it["url"].startswith("http"):
+            g = it.get("guid", "")
+            # 홈 주소만 있으면 회차마다 달라야 중복으로 걸러지지 않는다
+            it["url"] = g if g.startswith("http") else f"{s['home']}?ep={urllib.parse.quote(g, safe='')}" if s.get("home") and g else ""
+    items = [i for i in recent(items, EXPERT_LOOKBACK) if i["url"]][:s.get("max", 3)]
+    coverage[name] = f"ok({len(items)})"
+    out = []
+    for it in items:
+        c = mk("experts", s["name"], "person", s["why"], it)
+        c.update(format=s.get("format", "글"), person=s.get("person"), role=s.get("role"), topic=s.get("topic"),
+                 snippet=it.get("full", "")[:EXPERT_TEXT], full=it.get("full", ""))
+        out.append(c)
+    return out
+
+
+def job_tool(s):
+    out = job_rss("tools", s)
+    return sorted(out, key=lambda c: c["published"], reverse=True)[:s.get("max", 10)]
+
+
+def job_github(g):
+    """최근 만들어져 별이 빠르게 붙은 AI 저장소. 별 수는 조작될 수 있어 편집 단계에서 내용을 확인한다."""
+    since = (NOW - timedelta(days=g["days"])).strftime("%Y-%m-%d")
+    out = []
+    for q in g["queries"]:
+        r = get("https://api.github.com/search/repositories?sort=stars&per_page=10&q="
+                + urllib.parse.quote(f"{q} created:>{since} stars:>{g['min_stars']}"))
+        for x in (r.json().get("items", []) if r else []):
+            if x.get("description") and x["html_url"] not in {c["url"] for c in out}:
+                out.append({"section": "tools", "source_feed": "GitHub", "type": "community", "why_source": g["why"],
+                            "title": f"{x['full_name']}: {clean(x['description'], 160)}", "url": x["html_url"], "outlet": "GitHub",
+                            "published": parse_date(x["created_at"]).isoformat(),
+                            "snippet": f"★{x['stargazers_count']} · 포크 {x['forks_count']} · 최근 {g['days']}일 안에 생성 · {', '.join(x.get('topics', [])[:8])}"})
+    coverage["GitHub 새 저장소"] = f"ok({len(out)})" if out else "failed"
+    return out
+
+
 def title_key(t):
     return re.sub(r"[\W_]+", "", t.lower())
 
@@ -235,12 +291,18 @@ def main():
                 jobs.append(ex.submit(job_hn, key, sec["hn"]))
         for y in SRC.get("youtube", []):
             jobs.append(ex.submit(job_yt, y))
+        for s in SRC.get("experts", []):
+            jobs.append(ex.submit(job_expert, s))
+        for s in SRC.get("tools", {}).get("rss", []):
+            jobs.append(ex.submit(job_tool, s))
+        if SRC.get("tools", {}).get("github"):
+            jobs.append(ex.submit(job_github, SRC["tools"]["github"]))
         raw = [c for j in jobs for c in j.result()]
 
     # 14일 기억: 이미 낸 URL 제외
     seen_path = ROOT / "state" / "seen.json"
     seen = json.loads(seen_path.read_text(encoding="utf-8")) if seen_path.exists() else {}
-    seen_urls = {u for u, d in seen.get("urls", {}).items()}
+    seen_urls = {norm_url(u) for u, d in seen.get("urls", {}).items() if d != TODAY}   # 같은 날 다시 만들 때는 오늘 것을 빼지 않는다
 
     out, keys, titles = [], set(), []
     official_first = sorted(raw, key=lambda c: (c["type"] != "official", c["published"]), reverse=False)
@@ -263,7 +325,9 @@ def main():
         by_sec.setdefault(c["section"], []).append(c)
     for k in by_sec:  # 여러 매체 보도 + 최신 순
         by_sec[k].sort(key=lambda c: (len(c.get("also_reported_by", [])), c["published"]), reverse=True)
-        by_sec[k] = by_sec[k][:60]
+        by_sec[k] = by_sec[k][:SECTION_CAP.get(k, 60)]
+    texts = {c["url"]: c.pop("full") for c in by_sec.get("experts", [])}
+    (WORK / "experts_text.json").write_text(json.dumps(texts, ensure_ascii=False), encoding="utf-8")
 
     result = {"date": TODAY, "collected_at": datetime.now(KST).strftime("%Y-%m-%d %H:%M KST"),
               "coverage": coverage, "sections": by_sec}

@@ -45,8 +45,71 @@ for r in social.get("reddit", []):
     allowed.add(r["url"])
     if r.get("link"):
         allowed.add(r["link"])
+et_p = WORK / "experts_text.json"
+expert_text = {u: norm(t) for u, t in json.loads(et_p.read_text(encoding="utf-8")).items()} if et_p.exists() else {}
 x_text = {x["url"]: norm(x["text"]) + " " + norm(x.get("quoted")) for x in social.get("x", [])}
 allowed |= set(x_text)
+
+def text_ok(tag, obj, *fields):
+    for f in fields:
+        if not (isinstance(obj.get(f), str) and obj[f].strip()):
+            err(f"{tag} '{f}' 비어 있음")
+
+
+def urls_ok(tag, urls):
+    if not (isinstance(urls, list) and urls):
+        err(f"{tag} 근거 URL이 없음")
+        return
+    for u in urls:
+        if u not in allowed:
+            err(f"{tag} 수집되지 않은 URL(지어냈거나 변형됨): {u}")
+
+
+# 비서 브리핑
+b = draft.get("briefing")
+if not isinstance(b, dict):
+    err("briefing이 없음")
+else:
+    text_ok("[briefing]", b, "headline", "opening")
+    st = b.get("stories") or []
+    if not 3 <= len(st) <= 5:
+        err(f"[briefing] stories는 3~5개여야 함: {len(st)}개")
+    for i, s in enumerate(st):
+        tag = f"[story#{i + 1}]"
+        text_ok(tag, s, "kicker", "title", "take")
+        body = s.get("body")
+        if not (isinstance(body, list) and 2 <= len(body) <= 4 and all(isinstance(p, str) and p.strip() for p in body)):
+            err(f"{tag} body는 문단 2~4개여야 함")
+        urls_ok(tag, s.get("refs"))
+    if [f.get("key") for f in b.get("flows") or []] != ["economy", "rates", "stocks", "tech"]:
+        err("[briefing] flows는 economy, rates, stocks, tech 순서로 4개여야 함")
+    for f in b.get("flows") or []:
+        text_ok(f"[flow {f.get('key')}]", f, "line")
+        if f.get("dir") not in ("up", "down", "flat", "mixed"):
+            err(f"[flow {f.get('key')}] dir 잘못됨: {f.get('dir')}")
+    # 흐름에 적은 증시 숫자(소수)는 수집한 값과 같아야 한다
+    mk_p = WORK / "markets.json"
+    mk = json.loads(mk_p.read_text(encoding="utf-8")) if mk_p.exists() else []
+    if mk:
+        vals = [abs(m[k]) for m in mk for k in ("close", "d1", "d5", "m1")]
+        for f in b.get("flows") or []:
+            if f.get("key") not in ("rates", "stocks"):
+                continue
+            for t in re.findall(r"\d[\d,]*\.\d+", str(f.get("line"))):
+                n, dec = float(t.replace(",", "")), len(t.split(".")[1])
+                if not any(abs(v - n) <= 0.5 * 10 ** -dec + 1e-9 for v in vals):
+                    err(f"[flow {f['key']}] markets.json에 없는 숫자: {t}")
+    for i, w in enumerate(b.get("watch") or []):
+        text_ok(f"[watch#{i + 1}]", w, "when", "what", "why")
+
+radar = draft.get("radar")
+if not isinstance(radar, list) or len(radar) > 6:
+    err("radar는 0~6개 목록이어야 함")
+for i, t in enumerate(radar if isinstance(radar, list) else []):
+    text_ok(f"[radar#{i + 1}]", t, "name", "what", "use", "source")
+    if t.get("kind") not in ("service", "skill", "model", "tech"):
+        err(f"[radar#{i + 1}] kind 잘못됨: {t.get('kind')}")
+    urls_ok(f"[radar#{i + 1}]", [t.get("url")])
 
 if draft.get("date") != DATE:
     err(f"date가 {DATE}가 아님: {draft.get('date')}")
@@ -91,7 +154,7 @@ if total < 6:
 
 for i, v in enumerate(draft.get("voices", [])):
     tag = f"[voice#{i + 1}]"
-    for f in ("person", "role", "quote", "original", "url"):
+    for f in ("person", "role", "topic", "quote", "insight", "original", "url"):
         if not str(v.get(f, "")).strip():
             err(f"{tag} '{f}' 비어 있음")
     if v.get("url") not in allowed:
@@ -100,10 +163,14 @@ for i, v in enumerate(draft.get("voices", [])):
         o = norm(v.get("original")).rstrip(".…")
         if o and o not in x_text[v["url"]]:
             err(f"{tag} original이 X 원문과 글자 그대로 일치하지 않음 (발언 조작 금지)")
+    elif v["url"] in expert_text:
+        o = norm(v.get("original")).rstrip(".…")
+        if o and o not in expert_text[v["url"]]:
+            err(f"{tag} original이 수집된 글과 글자 그대로 일치하지 않음 (발언 조작 금지)")
 
 if errs:
     print(f"[validate] 실패 {len(errs)}건")
     for e in errs:
         print(" -", e)
     sys.exit(1)
-print(f"[validate] 통과: 뉴스 {total}건, 발언 {len(draft.get('voices', []))}건")
+print(f"[validate] 통과: 브리핑 {len(st)}꼭지, 뉴스 {total}건, 인사이트 {len(draft.get('voices', []))}건, 새 도구 {len(radar)}건")

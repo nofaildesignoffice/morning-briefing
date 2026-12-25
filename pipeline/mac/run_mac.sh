@@ -34,6 +34,8 @@ if [ -f "news/$DATE.json" ] && [ "${FORCE:-0}" != "1" ]; then echo "이미 발�
 
 python pipeline/fetch.py "$DATE" || { echo "[error] 수집 실패"; exit 1; }
 
+python pipeline/markets.py "$DATE" || echo "[warn] 증시 수집 실패 — 증시 숫자 없이 진행"
+
 SOCIAL_URL="$(python -c 'import pathlib,sys; print(pathlib.Path(sys.argv[1]).as_uri())' "$ROOT/pipeline/social.mjs")"
 timeout 900 ego-browser nodejs -e "await import('$SOCIAL_URL')" || echo "[warn] 소셜 수집 실패 — 레딧·X 없이 진행"
 
