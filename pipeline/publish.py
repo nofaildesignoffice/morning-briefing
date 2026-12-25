@@ -1,4 +1,4 @@
-"""4단계: 검증된 draft를 발행본으로 옮기고 기억(seen)·목록(index)을 갱신한다. git push는 run.sh가 한다.
+"""4단계: 검증된 draft를 발행본으로 옮기고 기억(seen)·목록(index)을 갱신한다. git push는 run_mac.sh가 한다.
 사용: python pipeline/publish.py [YYYY-MM-DD]
 """
 import json, sys

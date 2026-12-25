@@ -1,10 +1,11 @@
 #!/bin/bash
 # 모닝 브리핑 일일 발행(맥 전용). 이 폴더 안에서만 만들고 pipeline/mac/server.py가 보여준다.
-# 깃허브와 윈도우 PC에는 의존하지 않는다: 받아오지도(pull) 올리지도(push) 않는다.
+# 발행한 뒤 맥 전용 깃허브 저장소(morning-briefing)에 올린다. 받아오지는(pull) 않으며, 올리기에 실패해도 맥 화면에는 영향이 없다.
 #   발행 없이 시험:  NO_PUBLISH=1 bash pipeline/mac/run_mac.sh
 #   다시 만들기:     FORCE=1 bash pipeline/mac/run_mac.sh
 set -uo pipefail
 export PATH="$HOME/.local/share/morning-dashboard/venv/bin:$HOME/.local/bin:/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+export GIT_TERMINAL_PROMPT=0
 export LANG=ko_KR.UTF-8 LC_ALL=ko_KR.UTF-8 PYTHONIOENCODING=utf-8 PYTHONUTF8=1 TZ=Asia/Seoul
 # 이 저장소의 기존 커밋과 같은 작성자
 export GIT_AUTHOR_NAME=nofaildesignoffice GIT_COMMITTER_NAME=nofaildesignoffice
@@ -52,5 +53,5 @@ if [ "$NO_PUBLISH" = "1" ]; then echo "[done] 시험 실행 완료 — 발행하
 
 python pipeline/publish.py "$DATE" || exit 1
 echo "[done] 발행 완료 http://localhost:8780/#newsletter"
-# 변경 이력은 이 맥에만 남긴다(실패해도 발행에는 영향 없음)
-git add news state && git commit --quiet -m "newsletter: $DATE" -- news state || echo "[warn] 로컬 기록 커밋 실패"
+git add news state && git commit --quiet -m "newsletter: $DATE" -- news state || echo "[warn] 커밋 실패"
+timeout 120 git push --quiet origin main && echo "[done] 깃허브 공개본 https://nofaildesignoffice.github.io/morning-briefing/" || echo "[warn] 깃허브 올리기 실패 — 다음 발행 때 함께 올라감"
