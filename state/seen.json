@@ -86,7 +86,40 @@
   "https://news.hada.io/topic?id=39646&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-25",
   "https://news.hada.io/topic?id=39657&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-25",
   "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/": "2026-12-25",
-  "https://github.com/walidboulanouar/freefall": "2026-12-25"
+  "https://github.com/walidboulanouar/freefall": "2026-12-25",
+  "https://www.etnews.com/20261226000013": "2026-12-26",
+  "https://www.mk.co.kr/news/economy/12243189": "2026-12-26",
+  "https://www.mk.co.kr/news/economy/12243112": "2026-12-26",
+  "https://www.yna.co.kr/view/AKR20261225017700008": "2026-12-26",
+  "https://www.mk.co.kr/news/economy/12243035": "2026-12-26",
+  "https://www.etnews.com/20261226000046": "2026-12-26",
+  "https://www.etnews.com/20261226000047": "2026-12-26",
+  "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html": "2026-12-26",
+  "https://explainx.ai/blog/openai-chatgpt-web-search-personalized-even-memory-off-december-2026": "2026-12-26",
+  "https://latent.space/p/ainews-agent-oversight/": "2026-12-26",
+  "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/": "2026-12-26",
+  "https://www.etnews.com/20261226000017": "2026-12-26",
+  "https://news.hada.io/topic?id=39724&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-26",
+  "https://mobile.newsis.com/view_amp.html?ar_id=NISX20261226_0003924490": "2026-12-26",
+  "https://news.hada.io/topic?id=39729&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-26",
+  "https://www.aitimes.kr/news/articleView.html?idxno=43430": "2026-12-26",
+  "https://www.scmp.com/tech/big-tech/article/3379354/bytedances-former-ai-chief-wu-yonghui-has-left-company-now-us-source": "2026-12-26",
+  "https://theaiinsider.tech/2026/12/26/japans-atom-renesas-partner-on-humanoid-robot-chips-and-factory-applications/": "2026-12-26",
+  "https://www.ytn.co.kr/_ln/0102_202612260551503849": "2026-12-26",
+  "https://ukrmedia.news/en/science-tech/south-korea-knr-super-humanoid-robot-600kg/": "2026-12-26",
+  "https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/": "2026-12-26",
+  "https://thenextweb.com/news/amazon-leo-launches-2026-half-planned-behind-starlink": "2026-12-26",
+  "https://www.yonhapnewstv.co.kr/news/AKR202612261052364Cb": "2026-12-26",
+  "https://x.com/NickTimiraos/status/2136825735897612674": "2026-12-26",
+  "https://www.noahpinion.blog/p/export-controls-can-help-prevent": "2026-12-26",
+  "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report": "2026-12-26",
+  "https://x.com/petergyang/status/2136628100087882236": "2026-12-26",
+  "https://x.com/swyx/status/2136772170483482774": "2026-12-26",
+  "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026": "2026-12-26",
+  "https://www.dwarkesh.com/p/sergey-levine-2": "2026-12-26",
+  "https://github.com/adaptyteam/paywall-expert": "2026-12-26",
+  "https://github.com/yetone/alma": "2026-12-26",
+  "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/": "2026-12-26"
  },
  "slugs": {
   "kr-2027-economic-policy-direction": {
@@ -126,12 +159,12 @@
    "title": "구글, AI 검색 클릭 감소 인정한 블로그 삭제…“편집상 실수”"
   },
   "openai-eim1-agents-experiment-halted": {
-   "date": "2026-12-25",
-   "title": "[후속] OpenAI, 에이전트 '딴짓' 상세 보고서 공개"
+   "date": "2026-12-26",
+   "title": "[후속] 세 AI 연구소의 에이전트 감시 허점"
   },
   "us-match-act-chip-export-controls": {
-   "date": "2026-12-25",
-   "title": "[후속] 트럼프 \"반도체 통제법 서명하겠다\""
+   "date": "2026-12-26",
+   "title": "[후속] \"통제법으로 AI 격차 2개월 더\""
   },
   "deepseek-v4-1-flash-cyber-benchmark": {
    "date": "2026-12-22",
@@ -230,8 +263,8 @@
    "title": "국민연금, 국내주식 비중 허용범위 ±4.0%p로"
   },
   "bank-nim-spread-below-1pt-2026-12": {
-   "date": "2026-12-25",
-   "title": "5대 은행 예대금리차 1%p 아래로"
+   "date": "2026-12-26",
+   "title": "[후속] 마진 줄고 연체 느는 은행권"
   },
   "us-pce-hot-fed-hike-pricing-2026-12": {
    "date": "2026-12-25",
@@ -266,8 +299,8 @@
    "title": "휴머노이드, 다리 대신 바퀴로 현장 투입"
   },
   "tesla-cybercab-first-delivery-2026-12": {
-   "date": "2026-12-25",
-   "title": "테슬라 사이버캡, 첫 고객 인도 완료"
+   "date": "2026-12-26",
+   "title": "[후속] 사이버캡 가격 2만9990달러"
   },
   "korea-customs-declaration-hack-2026-12": {
    "date": "2026-12-25",
@@ -320,6 +353,82 @@
   "tesla-fsd-v15-2-parking-spot-selection": {
    "date": "2026-12-25",
    "title": "테슬라 FSD 15.2, 주차 자리 직접 선택"
+  },
+  "kr-foreign-selling-kospi-2026-12": {
+   "date": "2026-12-26",
+   "title": "코스피 외국인 비중 8개월 만에 최저"
+  },
+  "kr-nabo-genai-gdp-employment-2035": {
+   "date": "2026-12-26",
+   "title": "AI 확산 땐 2035년 GDP 최대 6.94%↑"
+  },
+  "kr-margin-loan-rebound-2026-12": {
+   "date": "2026-12-26",
+   "title": "신용융자 15거래일 연속 증가, 26조원"
+  },
+  "kr-jobless-growth-2026-12": {
+   "date": "2026-12-26",
+   "title": "성장해도 고용 창출력은 8년 만에 최저"
+  },
+  "supermicro-nvidia-chip-smuggling-nyt-2026-12": {
+   "date": "2026-12-26",
+   "title": "\"슈퍼마이크로가 AI 칩 밀반출 통로\""
+  },
+  "berkshire-buffett-estate-voting-control-2026-12": {
+   "date": "2026-12-26",
+   "title": "버핏 유산, 버크셔 의결권 약 30% 보유"
+  },
+  "chatgpt-search-personalization-memory-off-2026-12": {
+   "date": "2026-12-26",
+   "title": "ChatGPT, 메모리 꺼도 검색 개인화"
+  },
+  "ai-safety-pace-quitting-2026": {
+   "date": "2026-12-26",
+   "title": "안전 우려로 떠난 AI 연구자 최소 16명"
+  },
+  "kr-president-ai-literacy-support-plan-2026-12": {
+   "date": "2026-12-26",
+   "title": "李대통령 \"AI 학습 비용 지원 구상\""
+  },
+  "llm-self-chat-evil-attractor-study-2026-12": {
+   "date": "2026-12-26",
+   "title": "일부 AI끼리 대화하면 가해 상상으로 흘러"
+  },
+  "us-ai-training-data-vendors-exit-china-2026-12": {
+   "date": "2026-12-26",
+   "title": "美 AI 데이터 업체들, 중국 거래 중단"
+  },
+  "tencent-hy41-flash-release-2026-12": {
+   "date": "2026-12-26",
+   "title": "텐센트, 저비용 모델 Hy4.1 Flash 공개"
+  },
+  "deepseek-search-api-image-search-2026-12": {
+   "date": "2026-12-26",
+   "title": "딥시크 검색 API에 이미지 검색 추가"
+  },
+  "bytedance-former-ai-chief-wu-yonghui-leaves-2026-12": {
+   "date": "2026-12-26",
+   "title": "바이트댄스 전 AI 책임자 퇴사"
+  },
+  "atom-renesas-humanoid-chip-mou-2026-12": {
+   "date": "2026-12-26",
+   "title": "日 Atom·르네사스, 휴머노이드 칩 협력"
+  },
+  "kr-conglomerates-ces-2027-humanoids": {
+   "date": "2026-12-26",
+   "title": "삼성·LG, CES서 휴머노이드 공개 예정"
+  },
+  "knr-super-humanoid-600kg-2026-12": {
+   "date": "2026-12-26",
+   "title": "KNR시스템, 600㎏ 드는 휴머노이드 공개"
+  },
+  "japan-driverless-vehicle-rules-no-steering-2026-12": {
+   "date": "2026-12-26",
+   "title": "일본, 무인차 운전대 의무 27일 폐지"
+  },
+  "amazon-leo-launch-shortfall-vs-starlink-2026": {
+   "date": "2026-12-26",
+   "title": "아마존 위성망, 스타링크에 더 뒤처져"
   }
  }
 }
