@@ -119,7 +119,39 @@
   "https://www.dwarkesh.com/p/sergey-levine-2": "2026-12-26",
   "https://github.com/adaptyteam/paywall-expert": "2026-12-26",
   "https://github.com/yetone/alma": "2026-12-26",
-  "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/": "2026-12-26"
+  "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/": "2026-12-26",
+  "https://www.yna.co.kr/view/AKR20261226048700002": "2026-12-27",
+  "https://www.etnews.com/20261227000005": "2026-12-27",
+  "https://www.yna.co.kr/view/AKR20261227024900003": "2026-12-27",
+  "https://www.yna.co.kr/view/AKR20261227031600003": "2026-12-27",
+  "https://www.yna.co.kr/view/AKR20261227055000001": "2026-12-27",
+  "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html": "2026-12-27",
+  "https://www.yna.co.kr/view/AKR20261227026900002": "2026-12-27",
+  "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html": "2026-12-27",
+  "https://www.metroseoul.co.kr/article/20261227500420": "2026-12-27",
+  "https://www.thekeyword.co/news/chatgpt-search-ranking-factors": "2026-12-27",
+  "https://www.etnews.com/20261227000054": "2026-12-27",
+  "https://news.hada.io/topic?id=39785&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-27",
+  "https://www.etnews.com/20261227000004": "2026-12-27",
+  "https://www.mk.co.kr/news/society/12243454": "2026-12-27",
+  "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas": "2026-12-27",
+  "https://www.aitimes.kr/news/articleView.html?idxno=43435": "2026-12-27",
+  "https://www.scmp.com/tech/big-tech/article/3379387/huawei-ev-partner-seres-ai-both-selling-point-and-barrier-going-global": "2026-12-27",
+  "https://news.cgtn.com/news/2026-12-27/China-s-humanoid-robot-output-set-to-exceed-100-000-units-in-2026-1Td9TOiYorm/p.html": "2026-12-27",
+  "https://emergent.sh/news/soop-unveils-supers-humanoid-robot-livestreams": "2026-12-27",
+  "https://www.teslarati.com/tesla-grok-professional-chauffeur-garage-orientation/": "2026-12-27",
+  "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/": "2026-12-27",
+  "https://bloomingbit.io/feed/news/127430": "2026-12-27",
+  "https://paulkrugman.substack.com/p/the-chips-have-hit-the-fan": "2026-12-27",
+  "https://calculatedrisk.substack.com/p/new-home-sales-decrease-sharply-to-c45": "2026-12-27",
+  "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment": "2026-12-27",
+  "https://x.com/rauchg/status/2136922186317496670": "2026-12-27",
+  "https://x.com/levie/status/2136848546066206939": "2026-12-27",
+  "https://x.com/emollick/status/2136975538455531859": "2026-12-27",
+  "https://github.com/context-dot-dev/blood-browser": "2026-12-27",
+  "https://news.hada.io/topic?id=39773&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-27",
+  "https://github.com/PycKamil/skyfall": "2026-12-27",
+  "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/": "2026-12-27"
  },
  "slugs": {
   "kr-2027-economic-policy-direction": {
@@ -429,6 +461,94 @@
   "amazon-leo-launch-shortfall-vs-starlink-2026": {
    "date": "2026-12-26",
    "title": "아마존 위성망, 스타링크에 더 뒤처져"
+  },
+  "kr-bok-2027-monetary-policy-direction": {
+   "date": "2026-12-27",
+   "title": "한은 \"내년 물가 상당 기간 목표 상회\""
+  },
+  "skhynix-hbm4e-8high-mass-production": {
+   "date": "2026-12-27",
+   "title": "SK하이닉스, HBM4E 8단 양산 시작"
+  },
+  "kr-manufacturing-bsi-2027-q1": {
+   "date": "2026-12-27",
+   "title": "내년 1분기 제조업 전망 79로 하락"
+  },
+  "kr-seoul-apartment-kb-2026-12": {
+   "date": "2026-12-27",
+   "title": "서울 아파트 상승폭 4개월째 축소"
+  },
+  "kr-president-no-intervention-hard-landing": {
+   "date": "2026-12-27",
+   "title": "李대통령 \"경착륙해도 시장개입 안 해\""
+  },
+  "us-santa-rally-chip-controls-pce-week-2026-12": {
+   "date": "2026-12-27",
+   "title": "[후속] 산타 랠리 기대와 반도체 규제 충돌"
+  },
+  "coinbase-christmas-exploit-2026": {
+   "date": "2026-12-27",
+   "title": "코인베이스, 버그 악용돼 회사 자금 유출"
+  },
+  "byd-jlr-design-rights-copycat-cars": {
+   "date": "2026-12-27",
+   "title": "중국차 디자인 분쟁, 유럽 법정으로"
+  },
+  "kr-retail-ai-agent-shopping-open-or-block": {
+   "date": "2026-12-27",
+   "title": "AI 쇼핑 확산에 유통업계 개방·차단 갈려"
+  },
+  "openai-chatgpt-search-ranking-three-factors": {
+   "date": "2026-12-27",
+   "title": "[후속] ChatGPT 검색 순위 요소는 세 가지"
+  },
+  "ai-hacking-agents-7650-ips-week": {
+   "date": "2026-12-27",
+   "title": "일주일 새 AI 해킹 에이전트 IP 7650개"
+  },
+  "toss-vendor-access-key-leak-2026-12": {
+   "date": "2026-12-27",
+   "title": "토스, 보안업체 접근 키 탈취로 정보 유출"
+  },
+  "kr-ai-for-all-agent-marketplace-2027": {
+   "date": "2026-12-27",
+   "title": "'모두의 AI', 에이전트 생태계로 확대"
+  },
+  "ai-fake-car-damage-insurance-fraud": {
+   "date": "2026-12-27",
+   "title": "AI로 파손 사진 꾸며 보험금 청구"
+  },
+  "minimax-m4-ai-designed-55nm-accelerator": {
+   "date": "2026-12-27",
+   "title": "MiniMax \"AI 모델이 칩 배치까지 설계\""
+  },
+  "china-miit-2027-physical-ai-agent-internet-plan": {
+   "date": "2026-12-27",
+   "title": "中, 2027년 과제에 휴머노이드·에이전트"
+  },
+  "seres-huawei-chongqing-superfactory-ai": {
+   "date": "2026-12-27",
+   "title": "세레스·화웨이 공장, 로봇 3000대 가동"
+  },
+  "china-humanoid-output-100k-2026-ccid": {
+   "date": "2026-12-27",
+   "title": "中 휴머노이드 올해 생산 10만대 초과 전망"
+  },
+  "soop-supers-humanoid-livestream-robot": {
+   "date": "2026-12-27",
+   "title": "SOOP, 방송 촬영 휴머노이드 공개"
+  },
+  "tesla-fsd-v15-2-grok-voice-driving": {
+   "date": "2026-12-27",
+   "title": "[후속] 테슬라 FSD, Grok 말로 조작"
+  },
+  "spacex-shares-trump-accounts-second-wave": {
+   "date": "2026-12-27",
+   "title": "[후속] 스페이스X, 어린이 계좌에 추가 지급"
+  },
+  "tesla-spacex-merger-talks-may-resume-2027": {
+   "date": "2026-12-27",
+   "title": "테슬라·스페이스X 합병 재논의 관측"
   }
  }
 }
