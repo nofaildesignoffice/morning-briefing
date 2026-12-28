@@ -151,7 +151,35 @@
   "https://github.com/context-dot-dev/blood-browser": "2026-12-27",
   "https://news.hada.io/topic?id=39773&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-27",
   "https://github.com/PycKamil/skyfall": "2026-12-27",
-  "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/": "2026-12-27"
+  "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/": "2026-12-27",
+  "https://www.yna.co.kr/view/AKR20261228119651008": "2026-12-28",
+  "https://www.yna.co.kr/view/AKR20261228151900017": "2026-12-28",
+  "https://www.mk.co.kr/news/economy/12244084": "2026-12-28",
+  "https://www.yna.co.kr/view/AKR20261228116500008": "2026-12-28",
+  "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html": "2026-12-28",
+  "https://www.etnews.com/20261228000427": "2026-12-28",
+  "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html": "2026-12-28",
+  "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html": "2026-12-28",
+  "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html": "2026-12-28",
+  "https://www.etnews.com/20261228000266": "2026-12-28",
+  "https://news.hada.io/topic?id=39849&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-28",
+  "https://www.seroundtable.com/google-ai-overviews-and-ai-mode-autocomplete-42860.html": "2026-12-28",
+  "https://www.wikitree.co.kr/articles/1187099": "2026-12-28",
+  "https://www.hellot.net/news/article.html?no=117428": "2026-12-28",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451517": "2026-12-28",
+  "https://www.scmp.com/news/china/military/article/3379495/humanoid-robot-arms-race-china-and-us-hustle-battlefield-edge": "2026-12-28",
+  "https://www.etnews.com/20261228000150": "2026-12-28",
+  "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/": "2026-12-28",
+  "https://x.com/elerianm/status/2137534003007647905": "2026-12-28",
+  "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled": "2026-12-28",
+  "https://www.noahpinion.blog/p/japan-inc-can-thrive-in-the-age-of": "2026-12-28",
+  "https://x.com/levie/status/2137398295471509893": "2026-12-28",
+  "https://x.com/emollick/status/2137462722614776066": "2026-12-28",
+  "https://x.com/natolambert/status/2137223712973988301": "2026-12-28",
+  "https://github.com/Motionsites-AI/cinematic-scroll": "2026-12-28",
+  "https://github.com/gmidave/ai-motion-studio": "2026-12-28",
+  "https://news.hada.io/topic?id=39871&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-28",
+  "https://news.hada.io/topic?id=39859&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-28"
  },
  "slugs": {
   "kr-2027-economic-policy-direction": {
@@ -549,6 +577,78 @@
   "tesla-spacex-merger-talks-may-resume-2027": {
    "date": "2026-12-27",
    "title": "테슬라·스페이스X 합병 재논의 관측"
+  },
+  "kospi-drop-us-chip-export-law-2026-12-28": {
+   "date": "2026-12-28",
+   "title": "반도체 통제 우려에 코스피 2.05% 하락"
+  },
+  "kr-rnd-outlook-2027-it-hiring": {
+   "date": "2026-12-28",
+   "title": "내년 IT 연구개발, 투자 늘고 채용 줄 전망"
+  },
+  "kr-subscription-account-loan-surge-2026": {
+   "date": "2026-12-28",
+   "title": "청약통장 담보 마통 3년 반 새 47% 증가"
+  },
+  "kyobo-securities-data-leak-2026-12": {
+   "date": "2026-12-28",
+   "title": "교보증권 해킹, 992명 정보 유출"
+  },
+  "us-chip-export-control-act-unsigned-2026-12": {
+   "date": "2026-12-28",
+   "title": "트럼프, 칩 수출통제법 서명 없이 발효 허용"
+  },
+  "us-precision-strike-cuba-2026-12": {
+   "date": "2026-12-28",
+   "title": "미국, 쿠바 군사시설 정밀 타격"
+  },
+  "trump-calls-fed-most-dangerous-enemy-2026-12": {
+   "date": "2026-12-28",
+   "title": "트럼프 \"연준이 가장 위험한 적\""
+  },
+  "singapore-megaspeed-charges-2026-12": {
+   "date": "2026-12-28",
+   "title": "싱가포르, 엔비디아 서버 거래사 기소"
+  },
+  "us-canada-auto-tariff-50-deadline-2027": {
+   "date": "2026-12-28",
+   "title": "캐나다산 차 관세 50% 시한 1월 1일"
+  },
+  "kr-pipc-agentic-ai-privacy-guide-2026-12": {
+   "date": "2026-12-28",
+   "title": "개인정보위, AI 에이전트 처리 안내서 공개"
+  },
+  "anthropic-claude-desktop-resale-detection-test-2026-12": {
+   "date": "2026-12-28",
+   "title": "Claude Desktop 재판매 탐지 시험 종료"
+  },
+  "google-ai-overviews-autocomplete-2026-12": {
+   "date": "2026-12-28",
+   "title": "구글 AI 개요 후속 질문창에 자동완성"
+  },
+  "china-comprehensive-ai-law-draft-2026-12": {
+   "date": "2026-12-28",
+   "title": "中, AI 종합법 초안 첫 심의"
+  },
+  "china-ai-short-drama-oversupply-overseas-2026": {
+   "date": "2026-12-28",
+   "title": "中 AI 드라마 하루 최대 5000편, 해외로"
+  },
+  "doosan-robotics-agentic-sanding-ces-2027": {
+   "date": "2026-12-28",
+   "title": "두산로보틱스, CES서 AI 연마 로봇 공개"
+  },
+  "us-china-military-humanoid-race-2026-12": {
+   "date": "2026-12-28",
+   "title": "미중, 군용 휴머노이드 개발 경쟁"
+  },
+  "spacex-shares-trump-accounts-million-signups": {
+   "date": "2026-12-28",
+   "title": "[후속] 주식 기부 후 트럼프 계좌 100만개 증가"
+  },
+  "tesla-q4-2026-deliveries-preview": {
+   "date": "2026-12-28",
+   "title": "테슬라, 4분기 48만3900대 팔아야 연간 최고"
   }
  }
 }
