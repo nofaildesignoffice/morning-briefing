@@ -173,13 +173,43 @@
   "https://x.com/elerianm/status/2137534003007647905": "2026-12-28",
   "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled": "2026-12-28",
   "https://www.noahpinion.blog/p/japan-inc-can-thrive-in-the-age-of": "2026-12-28",
-  "https://x.com/levie/status/2137398295471509893": "2026-12-28",
+  "https://x.com/levie/status/2137398295471509893": "2026-12-29",
   "https://x.com/emollick/status/2137462722614776066": "2026-12-28",
   "https://x.com/natolambert/status/2137223712973988301": "2026-12-28",
   "https://github.com/Motionsites-AI/cinematic-scroll": "2026-12-28",
   "https://github.com/gmidave/ai-motion-studio": "2026-12-28",
   "https://news.hada.io/topic?id=39871&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-28",
-  "https://news.hada.io/topic?id=39859&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-28"
+  "https://news.hada.io/topic?id=39859&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-28",
+  "https://www.yna.co.kr/view/AKR20261229098500001": "2026-12-29",
+  "https://www.mk.co.kr/news/society/12244966": "2026-12-29",
+  "https://www.etnews.com/20261229000424": "2026-12-29",
+  "https://www.yna.co.kr/view/AKR20261229142900002": "2026-12-29",
+  "https://www.mk.co.kr/news/economy/12244983": "2026-12-29",
+  "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html": "2026-12-29",
+  "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html": "2026-12-29",
+  "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html": "2026-12-29",
+  "https://www.mk.co.kr/news/business/12244888": "2026-12-29",
+  "https://finance.yahoo.com/economy/policy/articles/goldman-sachs-identifies-potential-federal-120404744.html": "2026-12-29",
+  "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude": "2026-12-29",
+  "https://shattered.io/ex-openai-anthropic-researchers-seven-declarations-lowered-safety-standards-dec-29/": "2026-12-29",
+  "https://www.seroundtable.com/google-ai-mode-location-tags-on-product-images-42799.html": "2026-12-29",
+  "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences": "2026-12-29",
+  "https://www.khan.co.kr/article/202612291603001": "2026-12-29",
+  "https://www.mk.co.kr/news/it/12245059": "2026-12-29",
+  "https://autonews.gasgoo.com/articles/news/ubtechs-cumulative-industrial-humanoid-robot-production-surpasses-5000-units-2137760762399297536": "2026-12-29",
+  "https://www.datatooza.com/article/202612290918575385afd33d0cda_80": "2026-12-29",
+  "https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/": "2026-12-29",
+  "https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/": "2026-12-29",
+  "https://news.einfomax.co.kr/news/articleView.html?idxno=4451778": "2026-12-29",
+  "https://latent.space/p/ainews-declaude/": "2026-12-29",
+  "https://thezvi.substack.com/p/ode-to-a-wedding": "2026-12-29",
+  "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on": "2026-12-29",
+  "https://x.com/emollick/status/2137840686011502977": "2026-12-29",
+  "https://x.com/elerianm/status/2137551278284714222": "2026-12-29",
+  "https://github.com/sherwinvishesh/bungee": "2026-12-29",
+  "https://news.hada.io/topic?id=39923&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-29",
+  "https://news.hada.io/topic?id=39918&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-29",
+  "https://github.com/erfanzar/inferrax": "2026-12-29"
  },
  "slugs": {
   "kr-2027-economic-policy-direction": {
@@ -649,6 +679,90 @@
   "tesla-q4-2026-deliveries-preview": {
    "date": "2026-12-28",
    "title": "테슬라, 4분기 48만3900대 팔아야 연간 최고"
+  },
+  "kr-income-tax-bracket-adjustment-2027": {
+   "date": "2026-12-29",
+   "title": "소득세 낮은 과표구간 상향 추진"
+  },
+  "kr-employment-insurance-rate-2027": {
+   "date": "2026-12-29",
+   "title": "내년 고용보험료율 1.8%→2.0%"
+  },
+  "kr-security-ai-model-deploy-2027-01": {
+   "date": "2026-12-29",
+   "title": "정부, 1월 보안 특화 AI 조기 투입"
+  },
+  "kr-2027-treasury-issuance-plan": {
+   "date": "2026-12-29",
+   "title": "내년 국고채 219.8조 발행"
+  },
+  "kr-finance-blockchain-network-separation-exemption": {
+   "date": "2026-12-29",
+   "title": "금융권 블록체인 망분리 규제 특례"
+  },
+  "us-treasury-yields-fed-minutes-2026-12-29": {
+   "date": "2026-12-29",
+   "title": "美 국채금리 상승, 연준 회의록 대기"
+  },
+  "hormuz-tanker-mines-iran-talks-2026-12": {
+   "date": "2026-12-29",
+   "title": "호르무즈 유조선 기뢰 피해 주장"
+  },
+  "us-chip-export-control-act-china-retaliation-watch": {
+   "date": "2026-12-29",
+   "title": "[후속] 칩 통제법, 미중 휴전 시험대"
+  },
+  "us-ai-entry-level-developer-hiring-decline": {
+   "date": "2026-12-29",
+   "title": "AI 도입 뒤 초급 개발자 채용 급감"
+  },
+  "goldman-2027-equity-outlook-dovish-fed": {
+   "date": "2026-12-29",
+   "title": "골드만 “연준 선회 땐 AI 없이도 상승”"
+  },
+  "anthropic-claude-desktop-device-check-removed-details": {
+   "date": "2026-12-29",
+   "title": "[후속] Claude, 기기 검사 코드 제거"
+  },
+  "ai-safety-standards-researcher-declarations-states-lawsuit": {
+   "date": "2026-12-29",
+   "title": "연구자들 “AI 안전 기준 낮췄다” 진술"
+  },
+  "google-ai-mode-sponsored-location-labels-test": {
+   "date": "2026-12-29",
+   "title": "구글 AI 모드, 광고 상품에 지역 표시"
+  },
+  "minimax-cybersecurity-overhaul-ai-attack-simulation": {
+   "date": "2026-12-29",
+   "title": "MiniMax, AI 모의공격에 뚫려 보안 개편"
+  },
+  "china-banks-ai-cybersecurity-budget-2027": {
+   "date": "2026-12-29",
+   "title": "中 국유은행, 보안 예산 증액"
+  },
+  "kr-humanoid-robot-safety-guide-2026-12": {
+   "date": "2026-12-29",
+   "title": "휴머노이드, 울타리 없이 협업 가능"
+  },
+  "ubtech-industrial-humanoid-5000-units": {
+   "date": "2026-12-29",
+   "title": "UBTECH, 산업용 휴머노이드 5000대 생산"
+  },
+  "cmes-rainbow-robotics-humanoid-production-line-2027": {
+   "date": "2026-12-29",
+   "title": "씨메스, 내년 휴머노이드 양산라인 투입"
+  },
+  "agibot-nora-entertainment-humanoid-2026-12": {
+   "date": "2026-12-29",
+   "title": "AgiBot, 공연·매장용 로봇 NORA 공개"
+  },
+  "nhtsa-tesla-door-handle-probe-3-7m": {
+   "date": "2026-12-29",
+   "title": "테슬라 문손잡이 조사 370만대로 확대"
+  },
+  "musk-denies-nvidia-spacex-discount": {
+   "date": "2026-12-29",
+   "title": "머스크 “엔비디아 칩, 남들과 같은 값”"
   }
  }
 }
