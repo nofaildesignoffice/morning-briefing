@@ -204,12 +204,38 @@
   "https://latent.space/p/ainews-declaude/": "2026-12-29",
   "https://thezvi.substack.com/p/ode-to-a-wedding": "2026-12-29",
   "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on": "2026-12-29",
-  "https://x.com/emollick/status/2137840686011502977": "2026-12-29",
+  "https://x.com/emollick/status/2137840686011502977": "2026-12-30",
   "https://x.com/elerianm/status/2137551278284714222": "2026-12-29",
   "https://github.com/sherwinvishesh/bungee": "2026-12-29",
   "https://news.hada.io/topic?id=39923&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-29",
   "https://news.hada.io/topic?id=39918&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-29",
-  "https://github.com/erfanzar/inferrax": "2026-12-29"
+  "https://github.com/erfanzar/inferrax": "2026-12-29",
+  "https://www.yna.co.kr/view/AKR20261230081500002": "2026-12-30",
+  "https://www.mk.co.kr/news/economy/12245690": "2026-12-30",
+  "https://www.mk.co.kr/news/economy/12246037": "2026-12-30",
+  "https://www.etnews.com/20261230000441": "2026-12-30",
+  "https://www.mk.co.kr/news/economy/12245880": "2026-12-30",
+  "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html": "2026-12-30",
+  "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html": "2026-12-30",
+  "https://www.scmp.com/news/world/united-states-canada/article/3379731/google-says-hacker-stole-code-two-gemini-ai-models-data-breach": "2026-12-30",
+  "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html": "2026-12-30",
+  "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html": "2026-12-30",
+  "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/": "2026-12-30",
+  "https://www.scmp.com/tech/policy/article/3379785/china-races-contain-widening-ai-cyberattacks-businesses-struggle-keep-pace": "2026-12-30",
+  "https://www.scmp.com/tech/tech-war/article/3379765/china-eyes-ai-breakthrough-chip-design-us-models-remain-crucial-progress": "2026-12-30",
+  "https://www.yicaiglobal.com/news/chinas-humanoid-companion-robot-makers-face-production-hurdles-as-demand-takes-off": "2026-12-30",
+  "https://welaunch.kr/post/welaunch/R7JHTjLLPK4bSNVmSvQq": "2026-12-30",
+  "https://www.donga.com/news/Economy/article/all/20261230/135291555/1": "2026-12-30",
+  "https://electrek.co/2026/12/29/tesla-cybercab-order-agreement-resale-ban-buyback/": "2026-12-30",
+  "https://www.interconnects.ai/p/2026-interconnects-year-in-review": "2026-12-30",
+  "https://paulkrugman.substack.com/p/will-trump-bomb-the-federal-reserve": "2026-12-30",
+  "https://latent.space/p/ainews-gemini-4-breach/": "2026-12-30",
+  "https://x.com/hwchase17/status/2138135708644917566": "2026-12-30",
+  "https://x.com/rauchg/status/2138007487752372594": "2026-12-30",
+  "https://x.com/elerianm/status/2138269106528981131": "2026-12-30",
+  "https://github.com/web-casa/divemakeup": "2026-12-30",
+  "https://github.com/nassim-arifette/mobile-runner": "2026-12-30",
+  "https://superpowerdaily.com/posts/alibaba-releases-qwen-image-3-5-claiming-consistency-across-more-than-100-edits": "2026-12-30"
  },
  "slugs": {
   "kr-2027-economic-policy-direction": {
@@ -763,6 +789,74 @@
   "musk-denies-nvidia-spacex-discount": {
    "date": "2026-12-29",
    "title": "머스크 “엔비디아 칩, 남들과 같은 값”"
+  },
+  "ftc-blocks-naver-financial-dunamu-merger": {
+   "date": "2026-12-30",
+   "title": "공정위, 네이버·두나무 결합 불허"
+  },
+  "kr-industrial-activity-2026-11": {
+   "date": "2026-12-30",
+   "title": "11월 생산 0.6% 증가, 소매판매 1.8% 감소"
+  },
+  "kr-fsc-ai-agent-finance-sandbox-2027-q1": {
+   "date": "2026-12-30",
+   "title": "AI 에이전트 송금·결제 실증, 내년 1분기 착수"
+  },
+  "sk-hynix-asml-duv-9-3tn-order": {
+   "date": "2026-12-30",
+   "title": "SK하이닉스, ASML DUV 장비 9.3조원 도입"
+  },
+  "kdb-4tn-megaproject-loan-2027": {
+   "date": "2026-12-30",
+   "title": "산은, 반도체·AI에 4조원 특별자금"
+  },
+  "fed-minutes-jan-hike-odds-2026-12-30": {
+   "date": "2026-12-30",
+   "title": "회의록 앞두고 1월 인상 확률 85%"
+  },
+  "asia-bank-cyberattacks-20m-unauthorized-transfers": {
+   "date": "2026-12-30",
+   "title": "아시아 은행 해킹에 약 2천만 달러 무단 이체"
+  },
+  "google-gemini-4-code-exfiltration-2026-12": {
+   "date": "2026-12-30",
+   "title": "구글, Gemini 4 코드 유출 공개"
+  },
+  "oracle-broadcom-loan-openai-jalapeno-chips": {
+   "date": "2026-12-30",
+   "title": "오라클, OpenAI 칩 살 돈 최대 157억 달러 확보"
+  },
+  "anthropic-claude-desktop-device-check-backlash": {
+   "date": "2026-12-30",
+   "title": "[후속] Claude 기기 정보 수집에 이용자 반발"
+  },
+  "bytedance-ui-tars-mcp-rce-exploited": {
+   "date": "2026-12-30",
+   "title": "바이트댄스 AI 에이전트 취약점 실제 악용"
+  },
+  "china-urges-unplug-breached-networks-ai-attacks": {
+   "date": "2026-12-30",
+   "title": "中, AI 해킹 확산에 뚫린 망 차단 권고"
+  },
+  "china-ai-chip-design-reliance-on-us-models": {
+   "date": "2026-12-30",
+   "title": "중국 AI 칩 설계, 어려운 작업은 美 모델 의존"
+  },
+  "joyln-zeroth-m1-companion-humanoid-5000": {
+   "date": "2026-12-30",
+   "title": "중국 소형 휴머노이드, 주문 2만대 넘게 밀려"
+  },
+  "samsung-sds-robot-orchestration-ces-2027": {
+   "date": "2026-12-30",
+   "title": "삼성SDS, 로봇 통합 플랫폼 CES서 공개"
+  },
+  "spacex-lunarlink-605-satellites-filing": {
+   "date": "2026-12-30",
+   "title": "스페이스X, 위성 605기 달 통신망 추진"
+  },
+  "tesla-cybercab-resale-ban-buyback-clause": {
+   "date": "2026-12-30",
+   "title": "테슬라, 사이버캡 무단 재판매 금지"
   }
  }
 }
