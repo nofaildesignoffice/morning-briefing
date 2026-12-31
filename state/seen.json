@@ -235,7 +235,42 @@
   "https://x.com/elerianm/status/2138269106528981131": "2026-12-30",
   "https://github.com/web-casa/divemakeup": "2026-12-30",
   "https://github.com/nassim-arifette/mobile-runner": "2026-12-30",
-  "https://superpowerdaily.com/posts/alibaba-releases-qwen-image-3-5-claiming-consistency-across-more-than-100-edits": "2026-12-30"
+  "https://superpowerdaily.com/posts/alibaba-releases-qwen-image-3-5-claiming-consistency-across-more-than-100-edits": "2026-12-30",
+  "https://www.mk.co.kr/news/economy/12246658": "2026-12-31",
+  "https://www.yna.co.kr/view/AKR20261231082051003": "2026-12-31",
+  "https://www.yna.co.kr/view/AKR20261231135451003": "2026-12-31",
+  "https://www.yna.co.kr/view/AKR20261231123500003": "2026-12-31",
+  "https://www.yna.co.kr/view/AKR20261231150300003": "2026-12-31",
+  "https://thehill.com/newsletters/business-economy/6308959-fed-minutes-suggest-rate-hikes/": "2026-12-31",
+  "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html": "2026-12-31",
+  "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html": "2026-12-31",
+  "https://www.etnews.com/20261231000156": "2026-12-31",
+  "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html": "2026-12-31",
+  "https://news.hada.io/topic?id=40071&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-31",
+  "https://www.hallattorneys.com/dockets/anthropic": "2026-12-31",
+  "https://biz.chosun.com/en/en-it/2026/12/31/S7UD46CH35GHFG2HAQ2CPV6PYM/": "2026-12-31",
+  "https://www.seroundtable.com/chatgpt-google-ai-url-42877.html": "2026-12-31",
+  "https://www.scmp.com/tech/big-tech/article/3379007/demand-surges-bottlenecks-persist-how-far-can-chinas-chip-supply-chain-go-2027": "2026-12-31",
+  "https://www.scmp.com/tech/tech-war/article/3379910/good-news-coming-china-teases-chip-gains-zai-amid-tightening-us-curbs": "2026-12-31",
+  "https://www.scmp.com/tech/tech-trends/article/3379927/tencent-vows-company-wide-ai-overhaul-2027-keep-pace-rivals": "2026-12-31",
+  "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/": "2026-12-31",
+  "https://www.yicaiglobal.com/news/chinas-humanoid-robot-rental-boom-turns-into-price-war-squeezing-new-entrants": "2026-12-31",
+  "https://www.irobotnews.com/news/articleView.html?idxno=50379": "2026-12-31",
+  "https://www.financialpost.co.kr/news/articleView.html?idxno=309805": "2026-12-31",
+  "https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off/": "2026-12-31",
+  "https://electrek.co/2026/12/30/tesla-cybercab-mkbhd-no-highways-28-degrees/": "2026-12-31",
+  "https://www.teslarati.com/tesla-cybercab-pets-rules-musk/": "2026-12-31",
+  "https://x.com/elerianm/status/2138368942515376141": "2026-12-31",
+  "https://paulkrugman.substack.com/p/we-dont-need-no-education": "2026-12-31",
+  "https://www.noahpinion.blog/p/let-people-write-with-ai": "2026-12-31",
+  "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026": "2026-12-31",
+  "https://x.com/natolambert/status/2138387031772328426": "2026-12-31",
+  "https://x.com/emollick/status/2138241201019277808": "2026-12-31",
+  "https://calculatedrisk.substack.com/p/inflation-adjusted-house-prices-46-6bf": "2026-12-31",
+  "https://news.hada.io/topic?id=40065&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-31",
+  "https://news.hada.io/topic?id=40075&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-31",
+  "https://x.com/petergyang/status/2138300577071419486": "2026-12-31",
+  "https://news.hada.io/topic?id=40077&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-31"
  },
  "slugs": {
   "kr-2027-economic-policy-direction": {
@@ -857,6 +892,102 @@
   "tesla-cybercab-resale-ban-buyback-clause": {
    "date": "2026-12-30",
    "title": "테슬라, 사이버캡 무단 재판매 금지"
+  },
+  "kr-cpi-2026-12-annual": {
+   "date": "2026-12-31",
+   "title": "12월 소비자물가 2.9%, 넉 달 만에 반등"
+  },
+  "kr-seoul-apartment-jeonse-flat-2026-12-w4": {
+   "date": "2026-12-31",
+   "title": "서울 아파트값 5주째 하락, 전세는 99주 만에 보합"
+  },
+  "kr-gasoline-price-cap-lifted-2027-01": {
+   "date": "2026-12-31",
+   "title": "휘발유 최고가격제 1월 1일 해제"
+  },
+  "samsung-hynix-china-fab-equipment-license-2027": {
+   "date": "2026-12-31",
+   "title": "삼성·SK 中 공장 장비 반입 승인 해 넘길 듯"
+  },
+  "dram-nand-contract-price-2026-12": {
+   "date": "2026-12-31",
+   "title": "PC용 D램값 상승 멈춤, 낸드는 두 달 새 21% 하락"
+  },
+  "fed-minutes-december-2026-more-hikes": {
+   "date": "2026-12-31",
+   "title": "연준 회의록, 추가 금리 인상에 폭넓은 지지"
+  },
+  "oil-jump-trump-weighs-iran-strikes-2026-12-31": {
+   "date": "2026-12-31",
+   "title": "이란 공습 검토 보도에 유가 6% 가까이 급등"
+  },
+  "us-refined-copper-tariff-15-2027": {
+   "date": "2026-12-31",
+   "title": "美, 정제 구리에 15% 관세…구리값 급등"
+  },
+  "us-connected-vehicle-china-car-ban-signed": {
+   "date": "2026-12-31",
+   "title": "트럼프, 중국차 판매 금지법 서명"
+  },
+  "china-pmi-2026-12": {
+   "date": "2026-12-31",
+   "title": "中 제조업 PMI 49.5, 석 달 연속 위축"
+  },
+  "claude-desktop-chat-titles-sent-to-sift": {
+   "date": "2026-12-31",
+   "title": "[후속] Claude 대화 제목 외부 전송 기록 공개"
+  },
+  "anthropic-claude-desktop-class-action-umber-finch": {
+   "date": "2026-12-31",
+   "title": "Claude Desktop 기기 검사 두고 집단소송 제기"
+  },
+  "naver-hyperclova-x-omni-web-agent": {
+   "date": "2026-12-31",
+   "title": "네이버, 웹사이트 조작하는 AI 모델 공개"
+  },
+  "chatgpt-citations-google-ai-referrer-url": {
+   "date": "2026-12-31",
+   "title": "ChatGPT 출처 링크에 구글 AI 유입 표시"
+  },
+  "china-chip-self-sufficiency-2027-bottlenecks": {
+   "date": "2026-12-31",
+   "title": "中 반도체 자립, 2027년에도 병목 지속 전망"
+  },
+  "china-zai-domestic-chip-good-news-teaser": {
+   "date": "2026-12-31",
+   "title": "中 관영매체, Z.ai 국산 칩 성과 예고"
+  },
+  "tencent-company-wide-ai-overhaul-2027": {
+   "date": "2026-12-31",
+   "title": "텐센트, 2027년 전사 AI 개편 선언"
+  },
+  "alibaba-qwen-image-3-5-audio-4-closed-weights": {
+   "date": "2026-12-31",
+   "title": "[후속] 알리바바 새 이미지·음성 모델, 가중치 비공개"
+  },
+  "china-humanoid-rental-price-war-2026-12": {
+   "date": "2026-12-31",
+   "title": "中 휴머노이드 렌털료 폭락, 가격 전쟁"
+  },
+  "kr-robot-stocks-market-cap-2026-year-end": {
+   "date": "2026-12-31",
+   "title": "국내 로봇 상장사 시총 33조, 4월보다 26% 감소"
+  },
+  "doosan-robotics-vrnj-cobot-mou-progress": {
+   "date": "2026-12-31",
+   "title": "두산로보틱스, 태국 300대 MOU 중 157대 판매"
+  },
+  "spacex-anthropic-claude-cutoff-grok-training": {
+   "date": "2026-12-31",
+   "title": "머스크 \"Claude 차단은 내가 했고 해결됐다\""
+  },
+  "tesla-cybercab-operating-limits-highway-weather": {
+   "date": "2026-12-31",
+   "title": "사이버캡, 고속도로와 영하권 주행 불가 전언"
+  },
+  "tesla-cybercab-pets-terms-change": {
+   "date": "2026-12-31",
+   "title": "머스크, 사이버캡 반려동물 동승 허용 예고"
   }
  }
 }
