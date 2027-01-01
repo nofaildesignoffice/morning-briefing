@@ -270,7 +270,41 @@
   "https://news.hada.io/topic?id=40065&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-31",
   "https://news.hada.io/topic?id=40075&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-31",
   "https://x.com/petergyang/status/2138300577071419486": "2026-12-31",
-  "https://news.hada.io/topic?id=40077&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-31"
+  "https://news.hada.io/topic?id=40077&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2026-12-31",
+  "https://www.yna.co.kr/view/AKR20270101023953003": "2027-01-01",
+  "https://www.mk.co.kr/news/economy/12247626": "2027-01-01",
+  "https://www.mk.co.kr/news/economy/12247625": "2027-01-01",
+  "https://www.etnews.com/20270101000053": "2027-01-01",
+  "https://www.etnews.com/20270101000061": "2027-01-01",
+  "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html": "2027-01-01",
+  "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html": "2027-01-01",
+  "https://www.scmp.com/economy/policy/article/3379890/cash-king-again-ai-cyberattacks-give-physical-money-new-lease-life": "2027-01-01",
+  "https://www.etnews.com/20270101000033": "2027-01-01",
+  "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html": "2027-01-01",
+  "https://news.hada.io/topic?id=40130&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2027-01-01",
+  "https://www.etnews.com/20270101000036": "2027-01-01",
+  "https://news.hada.io/topic?id=40134&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2027-01-01",
+  "https://www.hani.co.kr/arti/international/china/1294673.html": "2027-01-01",
+  "https://www.scmp.com/tech/big-tech/article/3379653/capex-trend-will-chinese-tech-giants-keep-going-their-massive-ai-spending-2027": "2027-01-01",
+  "https://news.jkn.co.kr/post/1218527": "2027-01-01",
+  "https://kpinews.kr/newsView/1065576909426634": "2027-01-01",
+  "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/": "2027-01-01",
+  "https://latent.space/p/ainews-grok-5/": "2027-01-01",
+  "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/": "2027-01-01",
+  "https://www.yna.co.kr/view/AKR20270101065500003": "2027-01-01",
+  "https://paulkrugman.substack.com/p/america-abides": "2027-01-01",
+  "https://kyla.substack.com/p/the-2026-economy-in-10-cartoons": "2027-01-01",
+  "https://calculatedrisk.substack.com/p/freddie-mac-house-price-index-decreased-2a5": "2027-01-01",
+  "https://thezvi.substack.com/p/ai-201-deepmind-hacked": "2027-01-01",
+  "https://x.com/emollick/status/2138769285958815929": "2027-01-01",
+  "https://x.com/garrytan/status/2138824894683271242": "2027-01-01",
+  "https://x.com/amasad/status/2138683828571169117": "2027-01-01",
+  "https://x.com/natolambert/status/2138749925655515338": "2027-01-01",
+  "https://river.ai/river-1-base": "2027-01-01",
+  "https://github.com/anomalyco/bleed": "2027-01-01",
+  "https://github.com/farrashaykar/not-just-x": "2027-01-01",
+  "https://github.com/yasirnoori/unslop-dashboard": "2027-01-01",
+  "https://news.hada.io/topic?id=40123&utm_source=geeknews&utm_medium=rss&utm_campaign=news": "2027-01-01"
  },
  "slugs": {
   "kr-2027-economic-policy-direction": {
@@ -988,6 +1022,90 @@
   "tesla-cybercab-pets-terms-change": {
    "date": "2026-12-31",
    "title": "머스크, 사이버캡 반려동물 동승 허용 예고"
+  },
+  "kr-exports-2026-annual-record": {
+   "date": "2027-01-01",
+   "title": "작년 수출 1조1,931억달러, 역대 최대"
+  },
+  "kr-jeonse-loan-rule-single-home-owner-2027": {
+   "date": "2027-01-01",
+   "title": "비거주 1주택자 전세대출 규제 시행"
+  },
+  "kr-bank-time-deposits-december-2026-outflow": {
+   "date": "2027-01-01",
+   "title": "12월 5대 은행 정기예금 28조원 감소"
+  },
+  "us-stocks-close-2026-four-day-slide": {
+   "date": "2027-01-01",
+   "title": "[후속] 뉴욕증시 나흘 연속 하락 마감"
+  },
+  "us-long-treasury-sixth-year-decline": {
+   "date": "2027-01-01",
+   "title": "美 장기국채, 6년 연속 가격 하락 전망"
+  },
+  "us-canada-auto-tariff-35": {
+   "date": "2027-01-01",
+   "title": "트럼프, 캐나다산 자동차 관세 35%로 인상"
+  },
+  "el-nino-2027-shipping-food-prices": {
+   "date": "2027-01-01",
+   "title": "강력한 엘니뇨, 운임·식품값 압박 전망"
+  },
+  "ai-cyberattack-cash-reserve-advice-europe": {
+   "date": "2027-01-01",
+   "title": "AI 해킹 우려에 유럽서 현금 보유 권고"
+  },
+  "us-states-cyber-emergency-ai-attacks-2026-12": {
+   "date": "2027-01-01",
+   "title": "AI 해킹에 美 5개 주 사이버 비상사태"
+  },
+  "new-york-raise-act-in-effect": {
+   "date": "2027-01-01",
+   "title": "뉴욕 AI 안전법 시행, 사고 72시간 내 보고"
+  },
+  "codex-desktop-git-diff-sent-with-analytics-off": {
+   "date": "2027-01-01",
+   "title": "Codex Desktop, 분석 꺼도 코드 원문 전송"
+  },
+  "suleyman-2027-ai-cyber-control-predictions": {
+   "date": "2027-01-01",
+   "title": "MS AI CEO, 올해 대형 해킹·통제 상실 예고"
+  },
+  "felix-rieseberg-ambitious-ai-use": {
+   "date": "2027-01-01",
+   "title": "AI를 더 크게 쓰는 법: 고도·깊이·범위"
+  },
+  "china-first-ai-law-draft": {
+   "date": "2027-01-01",
+   "title": "중국, 첫 AI법 초안 공개"
+  },
+  "china-big-tech-ai-capex-2027-outlook": {
+   "date": "2027-01-01",
+   "title": "中 빅테크 AI 투자, 올해 둔화 예상"
+  },
+  "kr-robot-stocks-rally-ces-2027-samsung-humanoid": {
+   "date": "2027-01-01",
+   "title": "삼성 휴머노이드 예고에 로봇주 강세"
+  },
+  "samsung-bid-enchanted-tools": {
+   "date": "2027-01-01",
+   "title": "삼성, 프랑스 로봇기업 인수 제안 보도"
+  },
+  "physical-ai-2026-review-limits": {
+   "date": "2027-01-01",
+   "title": "피지컬 AI 확산에도 자율성 한계 뚜렷"
+  },
+  "grok-5-beta-launch": {
+   "date": "2027-01-01",
+   "title": "Grok 5 초기 시험판 공개"
+  },
+  "tesla-optimus-gen-3-debut": {
+   "date": "2027-01-01",
+   "title": "테슬라, 옵티머스 3세대 자율 동작 공개"
+  },
+  "tesla-korea-price-hike-2027-01": {
+   "date": "2027-01-01",
+   "title": "테슬라, 국내 모델Y·3 최대 170만원 인상"
   }
  }
 }
